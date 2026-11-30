@@ -167,7 +167,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="base-url" content="..">
-  <title>postProcess/video.py | Herschel-Bulkley Worthington Jets & Droplets Produced by Bursting Bubbles</title>
+  <title>postProcess/video.py | Herschel-Bulkley Worthington Jets &amp; Droplets Produced by Bursting Bubbles</title>
   
   <!-- Critical CSS for fastest paint -->
   <style>
@@ -198,7 +198,7 @@
   </style>
 
   <!-- Critical Meta Tags -->
-  <meta name="description" content="import numpy as np import os import subprocess as sp import matplotlib matplotlib.use('Agg') Use non-interactive backend import matplotlib.pyplot as plt from...">
+  <meta name="description" content="import numpy as np import os import subprocess as sp import matplotlib matplotlib.use(&#x27;Agg&#x27;) Use non-interactive backend import matplotlib.pyplot as plt from...">
   <meta name="author" content="CoMPhy Lab">
   <meta name="robots" content="index, follow">
   <meta name="keywords" content="gettingfacets, gettingfield, main, process_timestep, video, with">
@@ -332,6 +332,7 @@
           }, 100); // Short delay to ensure DOM is ready
       });
   </script>
+  <meta name="comphy-docs-sanitiser" content="1">
 </head>
 <body id="top">
 <script>window.repoName = "BurstingBubble_Herschel-Bulkley";</script>
@@ -422,8 +423,7 @@
                     </a>
                 </div>
                 
-                <div class="code-block-container"><div class="code-block-container"><pre
-                class="sourceCode python"><code class="sourceCode python"><span id="cb1-1"><span class="co"># Author: Vatsal Sanjay</span></span>
+                <div class="code-block-container"><div class="code-block-container"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb1-1"><span class="co"># Author: Vatsal Sanjay</span></span>
 <span id="cb1-2"><span class="co"># vatsalsanjay@gmail.com</span></span>
 <span id="cb1-3"><span class="co"># Physics of Fluids</span></span>
 <span id="cb1-4"><span class="co"># Last updated: Dec 24, 2024</span></span>
@@ -432,7 +432,7 @@
 <span id="cb1-7"><span class="im">import</span> os</span>
 <span id="cb1-8"><span class="im">import</span> subprocess <span class="im">as</span> sp</span>
 <span id="cb1-9"><span class="im">import</span> matplotlib</span>
-<span id="cb1-10">matplotlib.use(<span class="st">&#39;Agg&#39;</span>)  <span class="co"># Use non-interactive backend</span></span>
+<span id="cb1-10">matplotlib.use(<span class="st">'Agg'</span>)  <span class="co"># Use non-interactive backend</span></span>
 <span id="cb1-11"><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt</span>
 <span id="cb1-12"><span class="im">from</span> matplotlib.collections <span class="im">import</span> LineCollection</span>
 <span id="cb1-13"><span class="im">from</span> matplotlib.ticker <span class="im">import</span> StrMethodFormatter</span>
@@ -441,33 +441,33 @@
 <span id="cb1-16"><span class="im">import</span> argparse</span>
 <span id="cb1-17"></span>
 <span id="cb1-18"><span class="im">import</span> matplotlib.colors <span class="im">as</span> mcolors</span>
-<span id="cb1-19">custom_colors <span class="op">=</span> [<span class="st">&quot;white&quot;</span>, <span class="st">&quot;#DA8A67&quot;</span>, <span class="st">&quot;#A0522D&quot;</span>, <span class="st">&quot;#400000&quot;</span>]</span>
-<span id="cb1-20">custom_cmap <span class="op">=</span> mcolors.LinearSegmentedColormap.from_list(<span class="st">&quot;custom_hot&quot;</span>, custom_colors)</span>
+<span id="cb1-19">custom_colors <span class="op">=</span> [<span class="st">"white"</span>, <span class="st">"#DA8A67"</span>, <span class="st">"#A0522D"</span>, <span class="st">"#400000"</span>]</span>
+<span id="cb1-20">custom_cmap <span class="op">=</span> mcolors.LinearSegmentedColormap.from_list(<span class="st">"custom_hot"</span>, custom_colors)</span>
 <span id="cb1-21"></span>
 <span id="cb1-22"><span class="co"># Set up matplotlib configuration</span></span>
-<span id="cb1-23">plt.rcParams[<span class="st">&#39;text.usetex&#39;</span>] <span class="op">=</span> <span class="va">True</span></span>
-<span id="cb1-24">plt.rcParams[<span class="st">&#39;font.family&#39;</span>] <span class="op">=</span> <span class="st">&#39;serif&#39;</span></span>
-<span id="cb1-25">plt.rcParams[<span class="st">&#39;text.latex.preamble&#39;</span>] <span class="op">=</span> <span class="vs">r&#39;</span><span class="er">\</span><span class="vs">usepackage{amsmath}</span><span class="er">\</span><span class="vs">usepackage{amssymb}&#39;</span></span>
-<span id="cb1-26">plt.rcParams[<span class="st">&#39;mathtext.fontset&#39;</span>] <span class="op">=</span> <span class="st">&#39;cm&#39;</span></span>
-<span id="cb1-27">plt.rcParams[<span class="st">&#39;font.serif&#39;</span>] <span class="op">=</span> [<span class="st">&#39;Computer Modern Roman&#39;</span>] <span class="op">+</span> plt.rcParams[<span class="st">&#39;font.serif&#39;</span>]</span>
+<span id="cb1-23">plt.rcParams[<span class="st">'text.usetex'</span>] <span class="op">=</span> <span class="va">True</span></span>
+<span id="cb1-24">plt.rcParams[<span class="st">'font.family'</span>] <span class="op">=</span> <span class="st">'serif'</span></span>
+<span id="cb1-25">plt.rcParams[<span class="st">'text.latex.preamble'</span>] <span class="op">=</span> <span class="vs">r'</span><span class="er">\</span><span class="vs">usepackage{amsmath}</span><span class="er">\</span><span class="vs">usepackage{amssymb}'</span></span>
+<span id="cb1-26">plt.rcParams[<span class="st">'mathtext.fontset'</span>] <span class="op">=</span> <span class="st">'cm'</span></span>
+<span id="cb1-27">plt.rcParams[<span class="st">'font.serif'</span>] <span class="op">=</span> [<span class="st">'Computer Modern Roman'</span>] <span class="op">+</span> plt.rcParams[<span class="st">'font.serif'</span>]</span>
 <span id="cb1-28"></span>
 <span id="cb1-29"><span class="kw">def</span> gettingFacets(filename):</span>
-<span id="cb1-30">    exe <span class="op">=</span> [<span class="st">&quot;./getFacets&quot;</span>, filename]</span>
+<span id="cb1-30">    exe <span class="op">=</span> [<span class="st">"./getFacets"</span>, filename]</span>
 <span id="cb1-31">    p <span class="op">=</span> sp.Popen(exe, stdout<span class="op">=</span>sp.PIPE, stderr<span class="op">=</span>sp.PIPE)</span>
 <span id="cb1-32">    stdout, stderr <span class="op">=</span> p.communicate()</span>
-<span id="cb1-33">    temp1 <span class="op">=</span> stderr.decode(<span class="st">&quot;utf-8&quot;</span>)</span>
-<span id="cb1-34">    temp2 <span class="op">=</span> temp1.split(<span class="st">&quot;</span><span class="ch">\n</span><span class="st">&quot;</span>)</span>
+<span id="cb1-33">    temp1 <span class="op">=</span> stderr.decode(<span class="st">"utf-8"</span>)</span>
+<span id="cb1-34">    temp2 <span class="op">=</span> temp1.split(<span class="st">"</span><span class="ch">\n</span><span class="st">"</span>)</span>
 <span id="cb1-35">    segs <span class="op">=</span> []</span>
 <span id="cb1-36">    skip <span class="op">=</span> <span class="va">False</span></span>
 <span id="cb1-37">    <span class="cf">if</span> (<span class="bu">len</span>(temp2) <span class="op">&gt;</span> <span class="fl">1e2</span>):</span>
 <span id="cb1-38">        <span class="cf">for</span> n1 <span class="kw">in</span> <span class="bu">range</span>(<span class="bu">len</span>(temp2)):</span>
-<span id="cb1-39">            temp3 <span class="op">=</span> temp2[n1].split(<span class="st">&quot; &quot;</span>)</span>
-<span id="cb1-40">            <span class="cf">if</span> temp3 <span class="op">==</span> [<span class="st">&#39;&#39;</span>]:</span>
+<span id="cb1-39">            temp3 <span class="op">=</span> temp2[n1].split(<span class="st">" "</span>)</span>
+<span id="cb1-40">            <span class="cf">if</span> temp3 <span class="op">==</span> [<span class="st">''</span>]:</span>
 <span id="cb1-41">                skip <span class="op">=</span> <span class="va">False</span></span>
 <span id="cb1-42">                <span class="cf">pass</span></span>
 <span id="cb1-43">            <span class="cf">else</span>:</span>
 <span id="cb1-44">                <span class="cf">if</span> <span class="kw">not</span> skip:</span>
-<span id="cb1-45">                    temp4 <span class="op">=</span> temp2[n1<span class="op">+</span><span class="dv">1</span>].split(<span class="st">&quot; &quot;</span>)</span>
+<span id="cb1-45">                    temp4 <span class="op">=</span> temp2[n1<span class="op">+</span><span class="dv">1</span>].split(<span class="st">" "</span>)</span>
 <span id="cb1-46">                    r1, z1 <span class="op">=</span> np.array([<span class="bu">float</span>(temp3[<span class="dv">1</span>]), <span class="bu">float</span>(temp3[<span class="dv">0</span>])])</span>
 <span id="cb1-47">                    r2, z2 <span class="op">=</span> np.array([<span class="bu">float</span>(temp4[<span class="dv">1</span>]), <span class="bu">float</span>(temp4[<span class="dv">0</span>])])</span>
 <span id="cb1-48">                    segs.append(((r1, z1),(r2, z2)))</span>
@@ -476,17 +476,17 @@
 <span id="cb1-51">    <span class="cf">return</span> segs</span>
 <span id="cb1-52"></span>
 <span id="cb1-53"><span class="kw">def</span> gettingfield(filename, zmin, rmin, zmax, rmax, nr):</span>
-<span id="cb1-54">    exe <span class="op">=</span> [<span class="st">&quot;./getData&quot;</span>, filename, <span class="bu">str</span>(zmin), <span class="bu">str</span>(rmin), <span class="bu">str</span>(zmax), <span class="bu">str</span>(rmax), <span class="bu">str</span>(nr)]</span>
+<span id="cb1-54">    exe <span class="op">=</span> [<span class="st">"./getData"</span>, filename, <span class="bu">str</span>(zmin), <span class="bu">str</span>(rmin), <span class="bu">str</span>(zmax), <span class="bu">str</span>(rmax), <span class="bu">str</span>(nr)]</span>
 <span id="cb1-55">    p <span class="op">=</span> sp.Popen(exe, stdout<span class="op">=</span>sp.PIPE, stderr<span class="op">=</span>sp.PIPE)</span>
 <span id="cb1-56">    stdout, stderr <span class="op">=</span> p.communicate()</span>
-<span id="cb1-57">    temp1 <span class="op">=</span> stderr.decode(<span class="st">&quot;utf-8&quot;</span>)</span>
-<span id="cb1-58">    temp2 <span class="op">=</span> temp1.split(<span class="st">&quot;</span><span class="ch">\n</span><span class="st">&quot;</span>)</span>
+<span id="cb1-57">    temp1 <span class="op">=</span> stderr.decode(<span class="st">"utf-8"</span>)</span>
+<span id="cb1-58">    temp2 <span class="op">=</span> temp1.split(<span class="st">"</span><span class="ch">\n</span><span class="st">"</span>)</span>
 <span id="cb1-59">    <span class="co"># print(temp2) #debugging</span></span>
 <span id="cb1-60">    Rtemp, Ztemp, D2temp, veltemp  <span class="op">=</span> [],[],[],[]</span>
 <span id="cb1-61"></span>
 <span id="cb1-62">    <span class="cf">for</span> n1 <span class="kw">in</span> <span class="bu">range</span>(<span class="bu">len</span>(temp2)):</span>
-<span id="cb1-63">        temp3 <span class="op">=</span> temp2[n1].split(<span class="st">&quot; &quot;</span>)</span>
-<span id="cb1-64">        <span class="cf">if</span> temp3 <span class="op">==</span> [<span class="st">&#39;&#39;</span>]:</span>
+<span id="cb1-63">        temp3 <span class="op">=</span> temp2[n1].split(<span class="st">" "</span>)</span>
+<span id="cb1-64">        <span class="cf">if</span> temp3 <span class="op">==</span> [<span class="st">''</span>]:</span>
 <span id="cb1-65">            <span class="cf">pass</span></span>
 <span id="cb1-66">        <span class="cf">else</span>:</span>
 <span id="cb1-67">            Ztemp.append(<span class="bu">float</span>(temp3[<span class="dv">0</span>]))</span>
@@ -502,8 +502,8 @@
 <span id="cb1-77"></span>
 <span id="cb1-78">    nz <span class="op">=</span> <span class="bu">int</span>(<span class="bu">len</span>(Z)<span class="op">/</span>nr)</span>
 <span id="cb1-79"></span>
-<span id="cb1-80">    <span class="co"># print(&quot;nr is %d %d&quot; % (nr, len(R))) # debugging</span></span>
-<span id="cb1-81">    <span class="bu">print</span>(<span class="st">&quot;nz is </span><span class="sc">%d</span><span class="st">&quot;</span> <span class="op">%</span> nz)</span>
+<span id="cb1-80">    <span class="co"># print("nr is %d %d" % (nr, len(R))) # debugging</span></span>
+<span id="cb1-81">    <span class="bu">print</span>(<span class="st">"nz is </span><span class="sc">%d</span><span class="st">"</span> <span class="op">%</span> nz)</span>
 <span id="cb1-82"></span>
 <span id="cb1-83">    R.resize((nz, nr))</span>
 <span id="cb1-84">    Z.resize((nz, nr))</span>
@@ -516,15 +516,15 @@
 <span id="cb1-91"></span>
 <span id="cb1-92"><span class="kw">def</span> process_timestep(ti, caseToProcess, folder, nGFS, GridsPerR, rmin, rmax, zmin, zmax, lw):</span>
 <span id="cb1-93">    t <span class="op">=</span> <span class="fl">0.01</span> <span class="op">*</span> ti</span>
-<span id="cb1-94">    place <span class="op">=</span> <span class="ss">f&quot;</span><span class="sc">{</span>caseToProcess<span class="sc">}</span><span class="ss">/intermediate/snapshot-</span><span class="sc">{</span>t<span class="sc">:.4f}</span><span class="ss">&quot;</span></span>
-<span id="cb1-95">    name <span class="op">=</span> <span class="ss">f&quot;</span><span class="sc">{</span>folder<span class="sc">}</span><span class="ss">/</span><span class="sc">{</span><span class="bu">int</span>(t<span class="op">*</span><span class="dv">1000</span>)<span class="sc">:08d}</span><span class="ss">.png&quot;</span></span>
+<span id="cb1-94">    place <span class="op">=</span> <span class="ss">f"</span><span class="sc">{</span>caseToProcess<span class="sc">}</span><span class="ss">/intermediate/snapshot-</span><span class="sc">{</span>t<span class="sc">:.4f}</span><span class="ss">"</span></span>
+<span id="cb1-95">    name <span class="op">=</span> <span class="ss">f"</span><span class="sc">{</span>folder<span class="sc">}</span><span class="ss">/</span><span class="sc">{</span><span class="bu">int</span>(t<span class="op">*</span><span class="dv">1000</span>)<span class="sc">:08d}</span><span class="ss">.png"</span></span>
 <span id="cb1-96"></span>
 <span id="cb1-97">    <span class="cf">if</span> <span class="kw">not</span> os.path.exists(place):</span>
-<span id="cb1-98">        <span class="bu">print</span>(<span class="ss">f&quot;</span><span class="sc">{</span>place<span class="sc">}</span><span class="ss"> File not found!&quot;</span>)</span>
+<span id="cb1-98">        <span class="bu">print</span>(<span class="ss">f"</span><span class="sc">{</span>place<span class="sc">}</span><span class="ss"> File not found!"</span>)</span>
 <span id="cb1-99">        <span class="cf">return</span></span>
 <span id="cb1-100"></span>
 <span id="cb1-101">    <span class="cf">if</span> os.path.exists(name):</span>
-<span id="cb1-102">        <span class="bu">print</span>(<span class="ss">f&quot;</span><span class="sc">{</span>name<span class="sc">}</span><span class="ss"> Image present!&quot;</span>)</span>
+<span id="cb1-102">        <span class="bu">print</span>(<span class="ss">f"</span><span class="sc">{</span>name<span class="sc">}</span><span class="ss"> Image present!"</span>)</span>
 <span id="cb1-103">        <span class="cf">return</span></span>
 <span id="cb1-104"></span>
 <span id="cb1-105">    <span class="co"># --- Gather interface segments and field data as before ---</span></span>
@@ -541,16 +541,16 @@
 <span id="cb1-116">    fig, ax <span class="op">=</span> plt.subplots(<span class="dv">1</span>, <span class="dv">1</span>, figsize<span class="op">=</span>(<span class="fl">19.20</span>, <span class="fl">10.80</span>))</span>
 <span id="cb1-117"></span>
 <span id="cb1-118"></span>
-<span id="cb1-119">    ax.plot([<span class="op">-</span>rmax, rmax], [<span class="dv">0</span>, <span class="dv">0</span>], <span class="st">&#39;--&#39;</span>, color<span class="op">=</span><span class="st">&#39;grey&#39;</span>, linewidth<span class="op">=</span>lw)  <span class="co"># &quot;horizontal&quot; axis is z</span></span>
-<span id="cb1-120">    ax.plot([<span class="dv">0</span>, <span class="dv">0</span>], [zmin, zmax], <span class="st">&#39;-.&#39;</span>, color<span class="op">=</span><span class="st">&#39;grey&#39;</span>, linewidth<span class="op">=</span>lw)  <span class="co"># &quot;vertical&quot; axis is r</span></span>
+<span id="cb1-119">    ax.plot([<span class="op">-</span>rmax, rmax], [<span class="dv">0</span>, <span class="dv">0</span>], <span class="st">'--'</span>, color<span class="op">=</span><span class="st">'grey'</span>, linewidth<span class="op">=</span>lw)  <span class="co"># "horizontal" axis is z</span></span>
+<span id="cb1-120">    ax.plot([<span class="dv">0</span>, <span class="dv">0</span>], [zmin, zmax], <span class="st">'-.'</span>, color<span class="op">=</span><span class="st">'grey'</span>, linewidth<span class="op">=</span>lw)  <span class="co"># "vertical" axis is r</span></span>
 <span id="cb1-121"></span>
 <span id="cb1-122">    <span class="co"># Domain box:</span></span>
-<span id="cb1-123">    ax.plot([<span class="op">-</span>rmax, rmax], [zmin, zmin], <span class="st">&#39;-&#39;</span>, color<span class="op">=</span><span class="st">&#39;black&#39;</span>, linewidth<span class="op">=</span>lw)</span>
-<span id="cb1-124">    ax.plot([<span class="op">-</span>rmax, rmax], [zmax, zmax], <span class="st">&#39;-&#39;</span>, color<span class="op">=</span><span class="st">&#39;black&#39;</span>, linewidth<span class="op">=</span>lw)</span>
-<span id="cb1-125">    ax.plot([<span class="op">-</span>rmax, <span class="op">-</span>rmax], [zmin, zmax], <span class="st">&#39;-&#39;</span>, color<span class="op">=</span><span class="st">&#39;black&#39;</span>, linewidth<span class="op">=</span>lw)</span>
-<span id="cb1-126">    ax.plot([rmax, rmax], [zmin, zmax], <span class="st">&#39;-&#39;</span>, color<span class="op">=</span><span class="st">&#39;black&#39;</span>, linewidth<span class="op">=</span>lw)</span>
+<span id="cb1-123">    ax.plot([<span class="op">-</span>rmax, rmax], [zmin, zmin], <span class="st">'-'</span>, color<span class="op">=</span><span class="st">'black'</span>, linewidth<span class="op">=</span>lw)</span>
+<span id="cb1-124">    ax.plot([<span class="op">-</span>rmax, rmax], [zmax, zmax], <span class="st">'-'</span>, color<span class="op">=</span><span class="st">'black'</span>, linewidth<span class="op">=</span>lw)</span>
+<span id="cb1-125">    ax.plot([<span class="op">-</span>rmax, <span class="op">-</span>rmax], [zmin, zmax], <span class="st">'-'</span>, color<span class="op">=</span><span class="st">'black'</span>, linewidth<span class="op">=</span>lw)</span>
+<span id="cb1-126">    ax.plot([rmax, rmax], [zmin, zmax], <span class="st">'-'</span>, color<span class="op">=</span><span class="st">'black'</span>, linewidth<span class="op">=</span>lw)</span>
 <span id="cb1-127"></span>
-<span id="cb1-128">    line_segments <span class="op">=</span> LineCollection(segs, linewidths<span class="op">=</span><span class="dv">4</span>, colors<span class="op">=</span><span class="st">&#39;green&#39;</span>)</span>
+<span id="cb1-128">    line_segments <span class="op">=</span> LineCollection(segs, linewidths<span class="op">=</span><span class="dv">4</span>, colors<span class="op">=</span><span class="st">'green'</span>)</span>
 <span id="cb1-129">    ax.add_collection(line_segments)</span>
 <span id="cb1-130"></span>
 <span id="cb1-131">    <span class="co"># ----------------------------------------------------------</span></span>
@@ -558,53 +558,53 @@
 <span id="cb1-133">    <span class="co"># ----------------------------------------------------------</span></span>
 <span id="cb1-134">    cntrl1 <span class="op">=</span> ax.imshow(</span>
 <span id="cb1-135">        vel, </span>
-<span id="cb1-136">        cmap<span class="op">=</span><span class="st">&quot;Blues&quot;</span>, </span>
-<span id="cb1-137">        interpolation<span class="op">=</span><span class="st">&#39;bilinear&#39;</span>, </span>
-<span id="cb1-138">        origin<span class="op">=</span><span class="st">&#39;lower&#39;</span>, </span>
+<span id="cb1-136">        cmap<span class="op">=</span><span class="st">"Blues"</span>, </span>
+<span id="cb1-137">        interpolation<span class="op">=</span><span class="st">'bilinear'</span>, </span>
+<span id="cb1-138">        origin<span class="op">=</span><span class="st">'lower'</span>, </span>
 <span id="cb1-139">        extent<span class="op">=</span>extent_vel,</span>
 <span id="cb1-140">        vmin<span class="op">=</span><span class="fl">0.0</span>,</span>
 <span id="cb1-141">        vmax<span class="op">=</span><span class="fl">4e0</span></span>
 <span id="cb1-142">    )</span>
 <span id="cb1-143">    cntrl2 <span class="op">=</span> ax.imshow(</span>
 <span id="cb1-144">        D2, </span>
-<span id="cb1-145">        cmap<span class="op">=</span><span class="st">&quot;hot_r&quot;</span>, </span>
-<span id="cb1-146">        interpolation<span class="op">=</span><span class="st">&#39;bilinear&#39;</span>, </span>
-<span id="cb1-147">        origin<span class="op">=</span><span class="st">&#39;lower&#39;</span>, </span>
+<span id="cb1-145">        cmap<span class="op">=</span><span class="st">"hot_r"</span>, </span>
+<span id="cb1-146">        interpolation<span class="op">=</span><span class="st">'bilinear'</span>, </span>
+<span id="cb1-147">        origin<span class="op">=</span><span class="st">'lower'</span>, </span>
 <span id="cb1-148">        extent<span class="op">=</span>extent_D2,</span>
 <span id="cb1-149">        vmin<span class="op">=-</span><span class="fl">3e0</span>,</span>
 <span id="cb1-150">        vmax<span class="op">=</span><span class="fl">2e0</span></span>
 <span id="cb1-151">    )</span>
 <span id="cb1-152"></span>
 <span id="cb1-153">    <span class="co"># Equal aspect ensures squares in the new orientation</span></span>
-<span id="cb1-154">    ax.set_aspect(<span class="st">&#39;equal&#39;</span>)</span>
+<span id="cb1-154">    ax.set_aspect(<span class="st">'equal'</span>)</span>
 <span id="cb1-155">    ax.set_xlim(<span class="op">-</span>rmax, rmax)  <span class="co"># x range</span></span>
 <span id="cb1-156">    ax.set_ylim(zmin, zmax)  <span class="co"># y range</span></span>
 <span id="cb1-157"></span>
 <span id="cb1-158">    <span class="co"># Titles and labels that match the new orientation</span></span>
-<span id="cb1-159">    ax.set_title(<span class="vs">fr&#39;</span><span class="dv">$</span><span class="vs">t/</span><span class="ch">\t</span><span class="vs">au_</span><span class="ch">{{</span><span class="er">\</span><span class="vs">gamma</span><span class="ch">}}</span><span class="vs"> = </span><span class="sc">{</span>t<span class="sc">:.4f}</span><span class="dv">$</span><span class="vs">&#39;</span>, fontsize<span class="op">=</span>TickLabel)</span>
+<span id="cb1-159">    ax.set_title(<span class="vs">fr'</span><span class="dv">$</span><span class="vs">t/</span><span class="ch">\t</span><span class="vs">au_</span><span class="ch">{{</span><span class="er">\</span><span class="vs">gamma</span><span class="ch">}}</span><span class="vs"> = </span><span class="sc">{</span>t<span class="sc">:.4f}</span><span class="dv">$</span><span class="vs">'</span>, fontsize<span class="op">=</span>TickLabel)</span>
 <span id="cb1-160"></span>
 <span id="cb1-161">    <span class="co"># Colorbars: place them closer to the plot edges</span></span>
 <span id="cb1-162">    fig.subplots_adjust(left<span class="op">=</span><span class="fl">0.1</span>, right<span class="op">=</span><span class="fl">0.9</span>)  <span class="co"># adjust spacing for vertical colorbars</span></span>
 <span id="cb1-163">    </span>
 <span id="cb1-164">    <span class="co"># Left colorbar</span></span>
 <span id="cb1-165">    cbar_ax1 <span class="op">=</span> fig.add_axes([<span class="fl">0.07</span>, <span class="fl">0.15</span>, <span class="fl">0.02</span>, <span class="fl">0.7</span>])   <span class="co"># x,y,width,height in figure coords</span></span>
-<span id="cb1-166">    c1 <span class="op">=</span> plt.colorbar(cntrl1, cax<span class="op">=</span>cbar_ax1, orientation<span class="op">=</span><span class="st">&#39;vertical&#39;</span>)</span>
+<span id="cb1-166">    c1 <span class="op">=</span> plt.colorbar(cntrl1, cax<span class="op">=</span>cbar_ax1, orientation<span class="op">=</span><span class="st">'vertical'</span>)</span>
 <span id="cb1-167">    c1.ax.tick_params(labelsize<span class="op">=</span>TickLabel)</span>
-<span id="cb1-168">    c1.set_label(<span class="vs">r&#39;</span><span class="dv">$</span><span class="ch">\|</span><span class="vs">u_i</span><span class="ch">\|</span><span class="vs">/V_{</span><span class="er">\</span><span class="vs">gamma}</span><span class="dv">$</span><span class="vs">&#39;</span>, fontsize<span class="op">=</span>AxesLabel, labelpad<span class="op">=</span><span class="dv">10</span>, rotation<span class="op">=</span><span class="dv">90</span>, position<span class="op">=</span>(<span class="dv">0</span>,<span class="fl">0.5</span>))</span>
-<span id="cb1-169">    c1.ax.yaxis.set_label_position(<span class="st">&#39;left&#39;</span>)</span>
-<span id="cb1-170">    c1.ax.yaxis.set_ticks_position(<span class="st">&#39;left&#39;</span>)  <span class="co"># Move ticks to left side</span></span>
-<span id="cb1-171">    c1.ax.tick_params(axis<span class="op">=</span><span class="st">&#39;y&#39;</span>, labelright<span class="op">=</span><span class="va">False</span>, labelleft<span class="op">=</span><span class="va">True</span>)  <span class="co"># Move tick labels to left side</span></span>
+<span id="cb1-168">    c1.set_label(<span class="vs">r'</span><span class="dv">$</span><span class="ch">\|</span><span class="vs">u_i</span><span class="ch">\|</span><span class="vs">/V_{</span><span class="er">\</span><span class="vs">gamma}</span><span class="dv">$</span><span class="vs">'</span>, fontsize<span class="op">=</span>AxesLabel, labelpad<span class="op">=</span><span class="dv">10</span>, rotation<span class="op">=</span><span class="dv">90</span>, position<span class="op">=</span>(<span class="dv">0</span>,<span class="fl">0.5</span>))</span>
+<span id="cb1-169">    c1.ax.yaxis.set_label_position(<span class="st">'left'</span>)</span>
+<span id="cb1-170">    c1.ax.yaxis.set_ticks_position(<span class="st">'left'</span>)  <span class="co"># Move ticks to left side</span></span>
+<span id="cb1-171">    c1.ax.tick_params(axis<span class="op">=</span><span class="st">'y'</span>, labelright<span class="op">=</span><span class="va">False</span>, labelleft<span class="op">=</span><span class="va">True</span>)  <span class="co"># Move tick labels to left side</span></span>
 <span id="cb1-172"></span>
 <span id="cb1-173">    <span class="co"># Right colorbar</span></span>
 <span id="cb1-174">    cbar_ax2 <span class="op">=</span> fig.add_axes([<span class="fl">0.92</span>, <span class="fl">0.15</span>, <span class="fl">0.02</span>, <span class="fl">0.7</span>])</span>
-<span id="cb1-175">    c2 <span class="op">=</span> plt.colorbar(cntrl2, cax<span class="op">=</span>cbar_ax2, orientation<span class="op">=</span><span class="st">&#39;vertical&#39;</span>)</span>
+<span id="cb1-175">    c2 <span class="op">=</span> plt.colorbar(cntrl2, cax<span class="op">=</span>cbar_ax2, orientation<span class="op">=</span><span class="st">'vertical'</span>)</span>
 <span id="cb1-176">    c2.ax.tick_params(labelsize<span class="op">=</span>TickLabel)</span>
-<span id="cb1-177">    c2.set_label(<span class="vs">r&#39;</span><span class="dv">$</span><span class="ch">\|</span><span class="dv">\m</span><span class="vs">athcal{D}_{ij}</span><span class="ch">\|\t</span><span class="vs">au_{</span><span class="er">\</span><span class="vs">gamma}</span><span class="dv">$</span><span class="vs">&#39;</span>, fontsize<span class="op">=</span>AxesLabel, labelpad<span class="op">=</span><span class="dv">10</span>)</span>
+<span id="cb1-177">    c2.set_label(<span class="vs">r'</span><span class="dv">$</span><span class="ch">\|</span><span class="dv">\m</span><span class="vs">athcal{D}_{ij}</span><span class="ch">\|\t</span><span class="vs">au_{</span><span class="er">\</span><span class="vs">gamma}</span><span class="dv">$</span><span class="vs">'</span>, fontsize<span class="op">=</span>AxesLabel, labelpad<span class="op">=</span><span class="dv">10</span>)</span>
 <span id="cb1-178"></span>
-<span id="cb1-179">    ax.axis(<span class="st">&#39;off&#39;</span>)</span>
+<span id="cb1-179">    ax.axis(<span class="st">'off'</span>)</span>
 <span id="cb1-180"></span>
 <span id="cb1-181">    <span class="co"># Save with higher DPI and specific backend</span></span>
-<span id="cb1-182">    plt.savefig(name, bbox_inches<span class="op">=</span><span class="st">&quot;tight&quot;</span>, dpi<span class="op">=</span><span class="dv">150</span>, backend<span class="op">=</span><span class="st">&#39;agg&#39;</span>)</span>
+<span id="cb1-182">    plt.savefig(name, bbox_inches<span class="op">=</span><span class="st">"tight"</span>, dpi<span class="op">=</span><span class="dv">150</span>, backend<span class="op">=</span><span class="st">'agg'</span>)</span>
 <span id="cb1-183">    plt.close()</span>
 <span id="cb1-184"></span>
 <span id="cb1-185"><span class="kw">def</span> main():</span>
@@ -612,14 +612,14 @@
 <span id="cb1-187">    <span class="im">import</span> argparse</span>
 <span id="cb1-188"></span>
 <span id="cb1-189">    parser <span class="op">=</span> argparse.ArgumentParser()</span>
-<span id="cb1-190">    parser.add_argument(<span class="st">&#39;--CPUs&#39;</span>, <span class="bu">type</span><span class="op">=</span><span class="bu">int</span>, default<span class="op">=</span>mp.cpu_count(), <span class="bu">help</span><span class="op">=</span><span class="st">&#39;Number of CPUs to use&#39;</span>)</span>
-<span id="cb1-191">    parser.add_argument(<span class="st">&#39;--nGFS&#39;</span>, <span class="bu">type</span><span class="op">=</span><span class="bu">int</span>, default<span class="op">=</span><span class="dv">256</span>, <span class="bu">help</span><span class="op">=</span><span class="st">&#39;Number of restart files to process&#39;</span>)</span>
+<span id="cb1-190">    parser.add_argument(<span class="st">'--CPUs'</span>, <span class="bu">type</span><span class="op">=</span><span class="bu">int</span>, default<span class="op">=</span>mp.cpu_count(), <span class="bu">help</span><span class="op">=</span><span class="st">'Number of CPUs to use'</span>)</span>
+<span id="cb1-191">    parser.add_argument(<span class="st">'--nGFS'</span>, <span class="bu">type</span><span class="op">=</span><span class="bu">int</span>, default<span class="op">=</span><span class="dv">256</span>, <span class="bu">help</span><span class="op">=</span><span class="st">'Number of restart files to process'</span>)</span>
 <span id="cb1-192"></span>
-<span id="cb1-193">    parser.add_argument(<span class="st">&#39;--ZMAX&#39;</span>, <span class="bu">type</span><span class="op">=</span><span class="bu">float</span>, default<span class="op">=</span><span class="fl">1.0</span>, <span class="bu">help</span><span class="op">=</span><span class="st">&#39;Maximum Z value&#39;</span>)</span>
-<span id="cb1-194">    parser.add_argument(<span class="st">&#39;--RMAX&#39;</span>, <span class="bu">type</span><span class="op">=</span><span class="bu">float</span>, default<span class="op">=</span><span class="fl">4.0</span>, <span class="bu">help</span><span class="op">=</span><span class="st">&#39;Maximum R value&#39;</span>)</span>
-<span id="cb1-195">    parser.add_argument(<span class="st">&#39;--ZMIN&#39;</span>, <span class="bu">type</span><span class="op">=</span><span class="bu">float</span>, default<span class="op">=-</span><span class="fl">3.0</span>, <span class="bu">help</span><span class="op">=</span><span class="st">&#39;Minimum Z value&#39;</span>)</span>
-<span id="cb1-196">    parser.add_argument(<span class="st">&#39;--RMIN&#39;</span>, <span class="bu">type</span><span class="op">=</span><span class="bu">float</span>, default<span class="op">=</span><span class="fl">0.0</span>, <span class="bu">help</span><span class="op">=</span><span class="st">&#39;Minimum R value&#39;</span>)</span>
-<span id="cb1-197">    parser.add_argument(<span class="st">&#39;--caseToProcess&#39;</span>, <span class="bu">type</span><span class="op">=</span><span class="bu">str</span>, default<span class="op">=</span><span class="st">&#39;../testCases/burstingBubbleHB&#39;</span>, <span class="bu">help</span><span class="op">=</span><span class="st">&#39;Case to process&#39;</span>)</span>
+<span id="cb1-193">    parser.add_argument(<span class="st">'--ZMAX'</span>, <span class="bu">type</span><span class="op">=</span><span class="bu">float</span>, default<span class="op">=</span><span class="fl">1.0</span>, <span class="bu">help</span><span class="op">=</span><span class="st">'Maximum Z value'</span>)</span>
+<span id="cb1-194">    parser.add_argument(<span class="st">'--RMAX'</span>, <span class="bu">type</span><span class="op">=</span><span class="bu">float</span>, default<span class="op">=</span><span class="fl">4.0</span>, <span class="bu">help</span><span class="op">=</span><span class="st">'Maximum R value'</span>)</span>
+<span id="cb1-195">    parser.add_argument(<span class="st">'--ZMIN'</span>, <span class="bu">type</span><span class="op">=</span><span class="bu">float</span>, default<span class="op">=-</span><span class="fl">3.0</span>, <span class="bu">help</span><span class="op">=</span><span class="st">'Minimum Z value'</span>)</span>
+<span id="cb1-196">    parser.add_argument(<span class="st">'--RMIN'</span>, <span class="bu">type</span><span class="op">=</span><span class="bu">float</span>, default<span class="op">=</span><span class="fl">0.0</span>, <span class="bu">help</span><span class="op">=</span><span class="st">'Minimum R value'</span>)</span>
+<span id="cb1-197">    parser.add_argument(<span class="st">'--caseToProcess'</span>, <span class="bu">type</span><span class="op">=</span><span class="bu">str</span>, default<span class="op">=</span><span class="st">'../testCases/burstingBubbleHB'</span>, <span class="bu">help</span><span class="op">=</span><span class="st">'Case to process'</span>)</span>
 <span id="cb1-198">    </span>
 <span id="cb1-199">    args <span class="op">=</span> parser.parse_args()</span>
 <span id="cb1-200"></span>
@@ -636,7 +636,7 @@
 <span id="cb1-211">    GridsPerR <span class="op">=</span> <span class="dv">128</span></span>
 <span id="cb1-212"></span>
 <span id="cb1-213">    lw <span class="op">=</span> <span class="dv">2</span></span>
-<span id="cb1-214">    folder <span class="op">=</span> <span class="st">&#39;Video&#39;</span></span>
+<span id="cb1-214">    folder <span class="op">=</span> <span class="st">'Video'</span></span>
 <span id="cb1-215"></span>
 <span id="cb1-216">    <span class="cf">if</span> <span class="kw">not</span> os.path.isdir(folder):</span>
 <span id="cb1-217">        os.makedirs(folder)</span>
@@ -651,8 +651,9 @@
 <span id="cb1-226">        <span class="co"># Map the process_func to all timesteps</span></span>
 <span id="cb1-227">        pool.<span class="bu">map</span>(process_func, <span class="bu">range</span>(nGFS))</span>
 <span id="cb1-228"></span>
-<span id="cb1-229"><span class="cf">if</span> <span class="va">__name__</span> <span class="op">==</span> <span class="st">&quot;__main__&quot;</span>:</span>
+<span id="cb1-229"><span class="cf">if</span> <span class="va">__name__</span> <span class="op">==</span> <span class="st">"__main__"</span>:</span>
 <span id="cb1-230">    main()</span></code></pre></div></div>
+
             </div>
         </main>
 

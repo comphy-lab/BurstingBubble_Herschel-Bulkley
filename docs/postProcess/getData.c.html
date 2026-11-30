@@ -13,7 +13,7 @@
       // Handle localStorage access errors (private browsing, cookies disabled)
       console.warn('Unable to access localStorage:', storageError);
     }
-
+    
     let prefersDark = false;
     try {
       prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
@@ -21,7 +21,7 @@
       // Handle matchMedia access errors (unsupported browsers)
       console.warn('Unable to check media query:', mediaError);
     }
-
+    
     const theme = saved ? saved : (prefersDark ? 'dark' : 'light');
     document.documentElement.setAttribute('data-theme', theme);
     // Add theme class for CSS targeting
@@ -55,20 +55,20 @@
       --color-primary: #0066cc;
       --color-secondary: #036;
       --color-accent: #0099ff;
-
+      
       /* UI elements */
       --color-header-bg: #f5f5f5;
       --color-footer-bg: #2d2e33;
       --color-border: #e0e0e0;
       --color-input-bg: #f9f9f9;
-
+      
       /* Component colors */
       --color-preloader-bg: #ffffff;
       --color-loader: #0066cc;
       --color-card-bg: #ffffff;
       --color-code-bg: #f5f5f5;
     }
-
+    
     /* Dark theme variables applied via media query when JS is disabled */
     @media (prefers-color-scheme: dark) {
       :root:not(.theme-set) {
@@ -78,13 +78,13 @@
         --color-primary: #4d9fff;
         --color-secondary: #88ccff;
         --color-accent: #00bfff;
-
+        
         /* UI elements - dark mode */
         --color-header-bg: #121212;
         --color-footer-bg: #121212;
         --color-border: #333;
         --color-input-bg: #2d2d2d;
-
+        
         /* Component colors - dark mode */
         --color-preloader-bg: #1a1a1a;
         --color-loader: #4d9fff;
@@ -92,7 +92,7 @@
         --color-code-bg: #2d2d2d;
       }
     }
-
+    
     /* When JS sets the theme explicitly via data attribute */
     [data-theme="dark"] {
       /* Base colors - dark mode */
@@ -101,36 +101,36 @@
       --color-primary: #4d9fff;
       --color-secondary: #88ccff;
       --color-accent: #00bfff;
-
+      
       /* UI elements - dark mode */
       --color-header-bg: #121212;
       --color-footer-bg: #121212;
       --color-border: #333;
       --color-input-bg: #2d2d2d;
-
+      
       /* Component colors - dark mode */
       --color-preloader-bg: #1a1a1a;
       --color-loader: #4d9fff;
       --color-card-bg: #222;
       --color-code-bg: #2d2d2d;
     }
-
+    
     /* Prevent transition flashes during initial load */
     html:not(.transitions-enabled) * {
       transition: none !important;
     }
-
+    
     /* Apply theme to preloader and early elements */
     #preloader {
       background-color: var(--color-preloader-bg);
       color: var(--color-text);
     }
-
+    
     #loader {
       border-color: var(--color-loader);
       border-top-color: transparent;
     }
-
+    
     /* Noscript warning */
     .noscript-warning {
       background-color: var(--color-primary);
@@ -143,7 +143,7 @@
       right: 0;
       z-index: 1000;
     }
-
+    
     /* Theme indicator for no-JS */
     .theme-indicator {
       padding: 5px 10px;
@@ -152,12 +152,12 @@
       color: var(--color-text);
       text-align: center;
     }
-
+    
     /* Hide JS-only elements when no JS */
     .no-js .js-only {
       display: none !important;
     }
-
+    
     /* Show no-JS alternatives */
     .js .no-js-only {
       display: none !important;
@@ -167,8 +167,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="base-url" content="..">
-  <title>postProcess/getData.c | Herschel-Bulkley Worthington Jets & Droplets Produced by Bursting Bubbles</title>
-
+  <title>postProcess/getData.c | Herschel-Bulkley Worthington Jets &amp; Droplets Produced by Bursting Bubbles</title>
+  
   <!-- Critical CSS for fastest paint -->
   <style>
       .s-intro__title {
@@ -178,19 +178,19 @@
       .s-header {
           visibility: visible;
       }
-
+      
       /* Ensure theme toggle properly styled immediately */
       .theme-toggle {
           background-color: var(--color-background);
           color: var(--color-text);
       }
-
+      
       /* Control SVG visibility based on theme */
       [data-theme="dark"] .theme-toggle-icon.sun,
       :root:not([data-theme="dark"]) .theme-toggle-icon.moon {
           display: block;
       }
-
+      
       [data-theme="dark"] .theme-toggle-icon.moon,
       :root:not([data-theme="dark"]) .theme-toggle-icon.sun {
           display: none;
@@ -250,7 +250,7 @@
   <!-- MathJax safe mode with links off: maths in page text cannot create links of any kind -->
   <script>window.MathJax = {loader: {load: ['ui/safe']}, options: {safeOptions: {allow: {URLs: 'none'}}}};</script>
   <script src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js" integrity="sha384-Wuix6BuhrWbjDBs24bXrjf4ZQ5aFeFWBuKkFekO2t8xFU0iNaLQfp2K6/1Nxveei" crossorigin="anonymous" id="MathJax-script"></script>
-
+  
   <!-- Optimize page load performance -->
   <script>
     // Preconnect to critical domains
@@ -258,21 +258,21 @@
       'https://cdnjs.cloudflare.com',
       'https://cdn.jsdelivr.net'
     ];
-
+    
     preconnectDomains.forEach(domain => {
       const link = document.createElement('link');
       link.rel = 'preconnect';
       link.href = domain;
       link.crossOrigin = 'anonymous';
       document.head.appendChild(link);
-
+      
       // Also add DNS prefetch as fallback
       const dnsLink = document.createElement('link');
       dnsLink.rel = 'dns-prefetch';
       dnsLink.href = domain;
       document.head.appendChild(dnsLink);
     });
-
+    
     // Detect when document is fully loaded to remove preloader
     window.addEventListener('load', function() {
       const preloader = document.getElementById('preloader');
@@ -299,11 +299,11 @@
         document.head.appendChild(link);
         return link;
       }
-
+      
       // Check if we're on localhost
       if (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1') {
         // Use hardcoded version numbers for reliable loading
-
+        
         // Load Font Awesome using multiple CDNs to maximize reliability for local development
         loadStylesheet('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css');
         // Backup CDN if the first one fails
@@ -324,7 +324,7 @@
       // Mark page as JS-enabled and manage transitions
       document.documentElement.classList.remove('no-js');
       document.documentElement.classList.add('js');
-
+      
       // Allow CSS transitions after initial load to prevent transition flashes
       window.addEventListener('DOMContentLoaded', () => {
           setTimeout(() => {
@@ -332,6 +332,7 @@
           }, 100); // Short delay to ensure DOM is ready
       });
   </script>
+  <meta name="comphy-docs-sanitiser" content="1">
 </head>
 <body id="top">
 <script>window.repoName = "BurstingBubble_Herschel-Bulkley";</script>
@@ -410,180 +411,176 @@
 
         <!-- Main content -->
         <main class="content">
-
+            
             <div class="page-content">
-
+                
                                 <h1 class="page-title">postProcess/getData.c</h1>
-
-
+                
+                                
                                 <div class="raw-file-button-container">
                     <a href="https://github.com/comphy-lab/BurstingBubble_Herschel-Bulkley/raw/main/postProcess/getData.c" class="raw-file-button" target="_blank">
                         <i class="fa-brands fa-github"></i> See raw file
                     </a>
                 </div>
+                
+                <h1 id="getdata.c">getData.c</h1>
+<div class="code-block-container"><div class="code-block-container"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb1-1"><span class="co">/**</span></span>
+<span id="cb1-2"><span class="co"># Fluid Simulation Data Extraction</span></span>
+<span id="cb1-3"></span>
+<span id="cb1-4"><span class="co">This program extracts and processes data from fluid dynamics simulation </span></span>
+<span id="cb1-5"><span class="co">snapshots. It calculates key fluid mechanics quantities like strain rate</span></span>
+<span id="cb1-6"><span class="co">tensor invariants and velocity magnitudes from simulation output files.</span></span>
+<span id="cb1-7"></span>
+<span id="cb1-8"><span class="co">## Physical Background</span></span>
+<span id="cb1-9"></span>
+<span id="cb1-10"><span class="co">The code analyzes the spatial derivatives of velocity fields to compute</span></span>
+<span id="cb1-11"><span class="co">the second invariant of the strain rate tensor, which is an important</span></span>
+<span id="cb1-12"><span class="co">quantity for identifying vortical structures in fluid flows. Additionally,</span></span>
+<span id="cb1-13"><span class="co">it calculates velocity magnitudes throughout the flow field.</span></span>
+<span id="cb1-14"></span>
+<span id="cb1-15"><span class="co">The strain rate tensor is a fundamental quantity in fluid mechanics that </span></span>
+<span id="cb1-16"><span class="co">describes the rate of deformation of fluid elements. Its second invariant</span></span>
+<span id="cb1-17"><span class="co">is particularly useful for identifying regions of strong vorticity and shear,</span></span>
+<span id="cb1-18"><span class="co">making it valuable for visualizing coherent structures in turbulent flows.</span></span>
+<span id="cb1-19"></span>
+<span id="cb1-20"><span class="co">## Usage</span></span></code></pre></div></div>
+<p>./program filename xmin ymin xmax ymax ny</p>
+<div class="code-block-container"><pre><code>
+- filename: Path to simulation snapshot file
+- xmin, ymin: Minimum coordinates of the region of interest
+- xmax, ymax: Maximum coordinates of the region of interest
+- ny: Number of grid points in y-direction (resolution)
 
-                <h1 id="fluid-simulation-data-extraction">Fluid
-                Simulation Data Extraction</h1>
-                <p>This program extracts and processes data from fluid
-                dynamics simulation snapshots. It calculates key fluid
-                mechanics quantities like strain rate tensor invariants
-                and velocity magnitudes from simulation output
-                files.</p>
-                <h2 id="physical-background">Physical Background</h2>
-                <p>The code analyzes the spatial derivatives of velocity
-                fields to compute the second invariant of the strain
-                rate tensor, which is an important quantity for
-                identifying vortical structures in fluid flows.
-                Additionally, it calculates velocity magnitudes
-                throughout the flow field.</p>
-                <p>The strain rate tensor is a fundamental quantity in
-                fluid mechanics that describes the rate of deformation
-                of fluid elements. Its second invariant is particularly
-                useful for identifying regions of strong vorticity and
-                shear, making it valuable for visualizing coherent
-                structures in turbulent flows.</p>
-                <h2 id="usage">Usage</h2>
-                <div class="code-block-container"><pre><code>./program filename xmin ymin xmax ymax ny</code></pre></div>
-                <ul>
-                <li>filename: Path to simulation snapshot file</li>
-                <li>xmin, ymin: Minimum coordinates of the region of
-                interest</li>
-                <li>xmax, ymax: Maximum coordinates of the region of
-                interest</li>
-                <li>ny: Number of grid points in y-direction
-                (resolution)</li>
-                </ul>
-                <p><span class="citation"
-                data-cites="author">@author</span> Vatsal Sanjay <span
-                class="citation"
-                data-cites="affiliation">@affiliation</span> Physics of
-                Fluids Group, University of Twente <span
-                class="citation" data-cites="email">@email</span>
-                vatsalsanjay@gmail.com</p>
-                <div class="code-block-container"><div class="code-block-container"><pre
-                class="sourceCode c"><code class="sourceCode c"><span id="cb2-1"><span class="pp">#include </span><a href="http://basilisk.fr/src/utils.h" title="Link to Basilisk source for utils.h"><span class="im">"utils.h"</span></a></span>
-<span id="cb2-2"><span class="pp">#include </span><a href="http://basilisk.fr/src/output.h" title="Link to Basilisk source for output.h"><span class="im">"output.h"</span></a></span>
-<span id="cb2-3"></span>
-<span id="cb2-4">scalar f<span class="op">[];</span>  <span class="co">// Volume fraction field</span></span>
-<span id="cb2-5">vector u<span class="op">[];</span>  <span class="co">// Velocity field</span></span>
-<span id="cb2-6"></span>
-<span id="cb2-7"><span class="dt">char</span> filename<span class="op">[</span><span class="dv">80</span><span class="op">];</span></span>
-<span id="cb2-8"><span class="dt">int</span> nx<span class="op">,</span> ny<span class="op">,</span> len<span class="op">;</span></span>
-<span id="cb2-9"><span class="dt">double</span> xmin<span class="op">,</span> ymin<span class="op">,</span> xmax<span class="op">,</span> ymax<span class="op">,</span> Deltax<span class="op">,</span> Deltay<span class="op">;</span></span>
-<span id="cb2-10"></span>
-<span id="cb2-11">scalar D2c<span class="op">[],</span> vel<span class="op">[];</span>  <span class="co">// Derived fields</span></span>
-<span id="cb2-12">scalar <span class="op">*</span> list <span class="op">=</span> NULL<span class="op">;</span>  <span class="co">// List of fields to output</span></span></code></pre></div></div>
-                <h3 id="main-function">Main Function</h3>
-                <p>Processes command line arguments, restores simulation
-                data, computes derived quantities, and outputs results
-                to a formatted file.</p>
-                <ul>
-                <li>a: Number of command line arguments</li>
-                <li>arguments: Array of command line argument
-                strings</li>
-                </ul>
-                <p>Returns exit status code</p>
-                <div class="code-block-container"><div class="code-block-container"><pre
-                class="sourceCode c"><code class="sourceCode c"><span id="cb3-1"><span class="dt">int</span> main<span class="op">(</span><span class="dt">int</span> a<span class="op">,</span> <span class="dt">char</span> <span class="dt">const</span> <span class="op">*</span>arguments<span class="op">[])</span></span>
-<span id="cb3-2"><span class="op">{</span></span>
-<span id="cb3-3">  <span class="co">// Parse command line arguments</span></span>
-<span id="cb3-4">  sprintf<span class="op">(</span>filename<span class="op">,</span> <span class="st">&quot;</span><span class="sc">%s</span><span class="st">&quot;</span><span class="op">,</span> arguments<span class="op">[</span><span class="dv">1</span><span class="op">]);</span></span>
-<span id="cb3-5">  xmin <span class="op">=</span> atof<span class="op">(</span>arguments<span class="op">[</span><span class="dv">2</span><span class="op">]);</span> ymin <span class="op">=</span> atof<span class="op">(</span>arguments<span class="op">[</span><span class="dv">3</span><span class="op">]);</span></span>
-<span id="cb3-6">  xmax <span class="op">=</span> atof<span class="op">(</span>arguments<span class="op">[</span><span class="dv">4</span><span class="op">]);</span> ymax <span class="op">=</span> atof<span class="op">(</span>arguments<span class="op">[</span><span class="dv">5</span><span class="op">]);</span></span>
-<span id="cb3-7">  ny <span class="op">=</span> atoi<span class="op">(</span>arguments<span class="op">[</span><span class="dv">6</span><span class="op">]);</span></span>
-<span id="cb3-8"></span>
-<span id="cb3-9">  <span class="co">// Initialize list of fields to output</span></span>
-<span id="cb3-10">  list <span class="op">=</span> list_add<span class="op">(</span>list<span class="op">,</span> D2c<span class="op">);</span></span>
-<span id="cb3-11">  list <span class="op">=</span> list_add<span class="op">(</span>list<span class="op">,</span> vel<span class="op">);</span></span></code></pre></div></div>
-                <h2 id="data-processing">Data Processing</h2>
-                <p>Restores simulation data and calculates derived
-                quantities at each point:</p>
-                <ul>
-                <li>D2c: Log10 of the second invariant of the strain
-                rate tensor</li>
-                <li>vel: Velocity magnitude field</li>
-                </ul>
-                <p>The strain rate tensor components are computed using
-                finite difference approximations of the velocity
-                gradients.</p>
-                <div class="code-block-container"><div class="code-block-container"><pre
-                class="sourceCode c"><code class="sourceCode c"><span id="cb4-1">  restore<span class="op">(</span>file <span class="op">=</span> filename<span class="op">);</span></span>
-<span id="cb4-2">  foreach<span class="op">()</span> <span class="op">{</span></span>
-<span id="cb4-3">    <span class="co">// Calculate components of the strain rate tensor</span></span>
-<span id="cb4-4">    <span class="dt">double</span> D11 <span class="op">=</span> <span class="op">(</span>u<span class="op">.</span>y<span class="op">[</span><span class="dv">0</span><span class="op">,</span> <span class="dv">1</span><span class="op">]</span> <span class="op">-</span> u<span class="op">.</span>y<span class="op">[</span><span class="dv">0</span><span class="op">,</span> <span class="op">-</span><span class="dv">1</span><span class="op">])/(</span><span class="dv">2</span> <span class="op">*</span> Delta<span class="op">);</span></span>
-<span id="cb4-5">    <span class="dt">double</span> D22 <span class="op">=</span> <span class="op">(</span>u<span class="op">.</span>y<span class="op">[]/</span>y<span class="op">);</span></span>
-<span id="cb4-6">    <span class="dt">double</span> D33 <span class="op">=</span> <span class="op">(</span>u<span class="op">.</span>x<span class="op">[</span><span class="dv">1</span><span class="op">,</span> <span class="dv">0</span><span class="op">]</span> <span class="op">-</span> u<span class="op">.</span>x<span class="op">[-</span><span class="dv">1</span><span class="op">,</span> <span class="dv">0</span><span class="op">])/(</span><span class="dv">2</span> <span class="op">*</span> Delta<span class="op">);</span></span>
-<span id="cb4-7">    <span class="dt">double</span> D13 <span class="op">=</span> <span class="fl">0.5</span> <span class="op">*</span> <span class="op">((</span>u<span class="op">.</span>y<span class="op">[</span><span class="dv">1</span><span class="op">,</span> <span class="dv">0</span><span class="op">]</span> <span class="op">-</span> u<span class="op">.</span>y<span class="op">[-</span><span class="dv">1</span><span class="op">,</span> <span class="dv">0</span><span class="op">]</span> <span class="op">+</span> u<span class="op">.</span>x<span class="op">[</span><span class="dv">0</span><span class="op">,</span> <span class="dv">1</span><span class="op">]</span> <span class="op">-</span> u<span class="op">.</span>x<span class="op">[</span><span class="dv">0</span><span class="op">,</span> <span class="op">-</span><span class="dv">1</span><span class="op">])/(</span><span class="dv">2</span> <span class="op">*</span> Delta<span class="op">));</span></span>
-<span id="cb4-8"></span>
-<span id="cb4-9">    <span class="co">// Calculate the second invariant</span></span>
-<span id="cb4-10">    <span class="dt">double</span> D2 <span class="op">=</span> <span class="op">(</span>sq<span class="op">(</span>D11<span class="op">)</span> <span class="op">+</span> sq<span class="op">(</span>D22<span class="op">)</span> <span class="op">+</span> sq<span class="op">(</span>D33<span class="op">)</span> <span class="op">+</span> <span class="fl">2.0</span> <span class="op">*</span> sq<span class="op">(</span>D13<span class="op">));</span></span>
-<span id="cb4-11">    D2c<span class="op">[]</span> <span class="op">=</span> f<span class="op">[]</span> <span class="op">*</span> sqrt<span class="op">(</span>D2<span class="op">/</span><span class="fl">2.0</span><span class="op">);</span></span>
-<span id="cb4-12"></span>
-<span id="cb4-13">    <span class="co">// Convert to log scale for better visualization</span></span>
-<span id="cb4-14">    <span class="cf">if</span> <span class="op">(</span>D2c<span class="op">[]</span> <span class="op">&gt;</span> <span class="fl">0.</span><span class="op">)</span> <span class="op">{</span></span>
-<span id="cb4-15">      D2c<span class="op">[]</span> <span class="op">=</span> log<span class="op">(</span>D2c<span class="op">[])/</span>log<span class="op">(</span><span class="dv">10</span><span class="op">);</span></span>
-<span id="cb4-16">    <span class="op">}</span> <span class="cf">else</span> <span class="op">{</span></span>
-<span id="cb4-17">      D2c<span class="op">[]</span> <span class="op">=</span> <span class="op">-</span><span class="dv">10</span><span class="op">;</span>  <span class="co">// Floor value for zero or negative values</span></span>
-<span id="cb4-18">    <span class="op">}</span></span>
-<span id="cb4-19"></span>
-<span id="cb4-20">    <span class="co">// Calculate velocity magnitude</span></span>
-<span id="cb4-21">    vel<span class="op">[]</span> <span class="op">=</span> f<span class="op">[]</span> <span class="op">*</span> sqrt<span class="op">(</span>sq<span class="op">(</span>u<span class="op">.</span>x<span class="op">[])</span> <span class="op">+</span> sq<span class="op">(</span>u<span class="op">.</span>y<span class="op">[]));</span></span>
-<span id="cb4-22">  <span class="op">}</span></span></code></pre></div></div>
-                <h2 id="data-output">Data Output</h2>
-                <p>This section handles the output of processed
-                data:</p>
-                <ol type="1">
-                <li>Calculates the mesh dimensions based on
-                user-specified bounds</li>
-                <li>Interpolates field values onto a regular grid</li>
-                <li>Writes output data to a formatted text file</li>
-                </ol>
-                <p>The output format is a space-separated values file
-                with columns: x-coordinate, y-coordinate, followed by
-                values of each field in ‘list’.</p>
-                <div class="code-block-container"><div class="code-block-container"><pre
-                class="sourceCode c"><code class="sourceCode c"><span id="cb5-1">  <span class="dt">FILE</span> <span class="op">*</span> fp <span class="op">=</span> ferr<span class="op">;</span></span>
-<span id="cb5-2"></span>
-<span id="cb5-3">  <span class="co">// Calculate grid spacing and dimensions</span></span>
-<span id="cb5-4">  Deltay <span class="op">=</span> <span class="op">(</span><span class="dt">double</span><span class="op">)((</span>ymax <span class="op">-</span> ymin<span class="op">)/(</span>ny<span class="op">));</span></span>
-<span id="cb5-5">  nx <span class="op">=</span> <span class="op">(</span><span class="dt">int</span><span class="op">)((</span>xmax <span class="op">-</span> xmin<span class="op">)/</span>Deltay<span class="op">);</span></span>
-<span id="cb5-6">  Deltax <span class="op">=</span> <span class="op">(</span><span class="dt">double</span><span class="op">)((</span>xmax <span class="op">-</span> xmin<span class="op">)/(</span>nx<span class="op">));</span></span>
-<span id="cb5-7">  len <span class="op">=</span> list_len<span class="op">(</span>list<span class="op">);</span></span>
-<span id="cb5-8"></span>
-<span id="cb5-9">  <span class="co">// Allocate memory for interpolated field values</span></span>
-<span id="cb5-10">  <span class="dt">double</span> <span class="op">**</span> field <span class="op">=</span> <span class="op">(</span><span class="dt">double</span> <span class="op">**)</span> matrix_new<span class="op">(</span>nx<span class="op">,</span> ny <span class="op">+</span> <span class="dv">1</span><span class="op">,</span> len <span class="op">*</span> <span class="kw">sizeof</span><span class="op">(</span><span class="dt">double</span><span class="op">));</span></span>
-<span id="cb5-11"></span>
-<span id="cb5-12">  <span class="co">// Interpolate field values onto regular grid</span></span>
-<span id="cb5-13">  <span class="cf">for</span> <span class="op">(</span><span class="dt">int</span> i <span class="op">=</span> <span class="dv">0</span><span class="op">;</span> i <span class="op">&lt;</span> nx<span class="op">;</span> i<span class="op">++)</span> <span class="op">{</span></span>
-<span id="cb5-14">    <span class="dt">double</span> x <span class="op">=</span> Deltax <span class="op">*</span> <span class="op">(</span>i <span class="op">+</span> <span class="fl">1.</span><span class="op">/</span><span class="dv">2</span><span class="op">)</span> <span class="op">+</span> xmin<span class="op">;</span></span>
-<span id="cb5-15">    <span class="cf">for</span> <span class="op">(</span><span class="dt">int</span> j <span class="op">=</span> <span class="dv">0</span><span class="op">;</span> j <span class="op">&lt;</span> ny<span class="op">;</span> j<span class="op">++)</span> <span class="op">{</span></span>
-<span id="cb5-16">      <span class="dt">double</span> y <span class="op">=</span> Deltay <span class="op">*</span> <span class="op">(</span>j <span class="op">+</span> <span class="fl">1.</span><span class="op">/</span><span class="dv">2</span><span class="op">)</span> <span class="op">+</span> ymin<span class="op">;</span></span>
-<span id="cb5-17">      <span class="dt">int</span> k <span class="op">=</span> <span class="dv">0</span><span class="op">;</span></span>
-<span id="cb5-18">      <span class="cf">for</span> <span class="op">(</span>scalar s in list<span class="op">)</span> <span class="op">{</span></span>
-<span id="cb5-19">        field<span class="op">[</span>i<span class="op">][</span>len <span class="op">*</span> j <span class="op">+</span> k<span class="op">++]</span> <span class="op">=</span> interpolate<span class="op">(</span>s<span class="op">,</span> x<span class="op">,</span> y<span class="op">);</span></span>
-<span id="cb5-20">      <span class="op">}</span></span>
-<span id="cb5-21">    <span class="op">}</span></span>
-<span id="cb5-22">  <span class="op">}</span></span>
-<span id="cb5-23"></span>
-<span id="cb5-24">  <span class="co">// Write interpolated data to output file</span></span>
-<span id="cb5-25">  <span class="cf">for</span> <span class="op">(</span><span class="dt">int</span> i <span class="op">=</span> <span class="dv">0</span><span class="op">;</span> i <span class="op">&lt;</span> nx<span class="op">;</span> i<span class="op">++)</span> <span class="op">{</span></span>
-<span id="cb5-26">    <span class="dt">double</span> x <span class="op">=</span> Deltax <span class="op">*</span> <span class="op">(</span>i <span class="op">+</span> <span class="fl">1.</span><span class="op">/</span><span class="dv">2</span><span class="op">)</span> <span class="op">+</span> xmin<span class="op">;</span></span>
-<span id="cb5-27">    <span class="cf">for</span> <span class="op">(</span><span class="dt">int</span> j <span class="op">=</span> <span class="dv">0</span><span class="op">;</span> j <span class="op">&lt;</span> ny<span class="op">;</span> j<span class="op">++)</span> <span class="op">{</span></span>
-<span id="cb5-28">      <span class="dt">double</span> y <span class="op">=</span> Deltay <span class="op">*</span> <span class="op">(</span>j <span class="op">+</span> <span class="fl">1.</span><span class="op">/</span><span class="dv">2</span><span class="op">)</span> <span class="op">+</span> ymin<span class="op">;</span></span>
-<span id="cb5-29">      fprintf<span class="op">(</span>fp<span class="op">,</span> <span class="st">&quot;</span><span class="sc">%g</span><span class="st"> </span><span class="sc">%g</span><span class="st">&quot;</span><span class="op">,</span> x<span class="op">,</span> y<span class="op">);</span></span>
-<span id="cb5-30">      <span class="dt">int</span> k <span class="op">=</span> <span class="dv">0</span><span class="op">;</span></span>
-<span id="cb5-31">      <span class="cf">for</span> <span class="op">(</span>scalar s in list<span class="op">)</span> <span class="op">{</span></span>
-<span id="cb5-32">        fprintf<span class="op">(</span>fp<span class="op">,</span> <span class="st">&quot; </span><span class="sc">%g</span><span class="st">&quot;</span><span class="op">,</span> field<span class="op">[</span>i<span class="op">][</span>len <span class="op">*</span> j <span class="op">+</span> k<span class="op">++]);</span></span>
-<span id="cb5-33">      <span class="op">}</span></span>
-<span id="cb5-34">      fputc<span class="op">(</span><span class="ch">&#39;</span><span class="sc">\n</span><span class="ch">&#39;</span><span class="op">,</span> fp<span class="op">);</span></span>
-<span id="cb5-35">    <span class="op">}</span></span>
-<span id="cb5-36">  <span class="op">}</span></span>
-<span id="cb5-37"></span>
-<span id="cb5-38">  <span class="co">// Clean up resources</span></span>
-<span id="cb5-39">  fflush<span class="op">(</span>fp<span class="op">);</span></span>
-<span id="cb5-40">  fclose<span class="op">(</span>fp<span class="op">);</span></span>
-<span id="cb5-41">  matrix_free<span class="op">(</span>field<span class="op">);</span></span>
-<span id="cb5-42"><span class="op">}</span></span></code></pre></div></div>
+@author Vatsal Sanjay
+@affiliation Physics of Fluids Group, University of Twente
+@email vatsalsanjay@gmail.com
+ */
+
+#include "utils.h"
+#include "output.h"
+
+scalar f[];  // Volume fraction field
+vector u[];  // Velocity field
+
+char filename[80];
+int nx, ny, len;
+double xmin, ymin, xmax, ymax, Deltax, Deltay;
+
+scalar D2c[], vel[];  // Derived fields
+scalar * list = NULL;  // List of fields to output
+
+/**
+### Main Function
+
+Processes command line arguments, restores simulation data,
+computes derived quantities, and outputs results to a formatted file.
+
+- a: Number of command line arguments
+- arguments: Array of command line argument strings
+
+Returns exit status code
+*/
+int main(int a, char const *arguments[])
+{
+  // Parse command line arguments
+  sprintf(filename, "%s", arguments[1]);
+  xmin = atof(arguments[2]); ymin = atof(arguments[3]);
+  xmax = atof(arguments[4]); ymax = atof(arguments[5]);
+  ny = atoi(arguments[6]);
+
+  // Initialize list of fields to output
+  list = list_add(list, D2c);
+  list = list_add(list, vel);
+
+/**
+## Data Processing
+
+Restores simulation data and calculates derived quantities at each point:
+
+- D2c: Log10 of the second invariant of the strain rate tensor
+- vel: Velocity magnitude field
+
+The strain rate tensor components are computed using finite difference
+approximations of the velocity gradients.
+*/
+  restore(file = filename);
+  foreach() {
+    // Calculate components of the strain rate tensor
+    double D11 = (u.y[0, 1] - u.y[0, -1])/(2 * Delta);
+    double D22 = (u.y[]/y);
+    double D33 = (u.x[1, 0] - u.x[-1, 0])/(2 * Delta);
+    double D13 = 0.5 * ((u.y[1, 0] - u.y[-1, 0] + u.x[0, 1] - u.x[0, -1])/(2 * Delta));
+
+    // Calculate the second invariant
+    double D2 = (sq(D11) + sq(D22) + sq(D33) + 2.0 * sq(D13));
+    D2c[] = f[] * sqrt(D2/2.0);
+
+    // Convert to log scale for better visualization
+    if (D2c[] &gt; 0.) {
+      D2c[] = log(D2c[])/log(10);
+    } else {
+      D2c[] = -10;  // Floor value for zero or negative values
+    }
+
+    // Calculate velocity magnitude
+    vel[] = f[] * sqrt(sq(u.x[]) + sq(u.y[]));
+  }
+
+/**
+## Data Output
+
+This section handles the output of processed data:
+
+1. Calculates the mesh dimensions based on user-specified bounds
+2. Interpolates field values onto a regular grid
+3. Writes output data to a formatted text file
+
+The output format is a space-separated values file with columns:
+x-coordinate, y-coordinate, followed by values of each field in 'list'.
+*/
+  FILE * fp = ferr;
+
+  // Calculate grid spacing and dimensions
+  Deltay = (double)((ymax - ymin)/(ny));
+  nx = (int)((xmax - xmin)/Deltay);
+  Deltax = (double)((xmax - xmin)/(nx));
+  len = list_len(list);
+
+  // Allocate memory for interpolated field values
+  double ** field = (double **) matrix_new(nx, ny + 1, len * sizeof(double));
+
+  // Interpolate field values onto regular grid
+  for (int i = 0; i &lt; nx; i++) {
+    double x = Deltax * (i + 1./2) + xmin;
+    for (int j = 0; j &lt; ny; j++) {
+      double y = Deltay * (j + 1./2) + ymin;
+      int k = 0;
+      for (scalar s in list) {
+        field[i][len * j + k++] = interpolate(s, x, y);
+      }
+    }
+  }
+
+  // Write interpolated data to output file
+  for (int i = 0; i &lt; nx; i++) {
+    double x = Deltax * (i + 1./2) + xmin;
+    for (int j = 0; j &lt; ny; j++) {
+      double y = Deltay * (j + 1./2) + ymin;
+      fprintf(fp, "%g %g", x, y);
+      int k = 0;
+      for (scalar s in list) {
+        fprintf(fp, " %g", field[i][len * j + k++]);
+      }
+      fputc('\n', fp);
+    }
+  }
+
+  // Clean up resources
+  fflush(fp);
+  fclose(fp);
+  matrix_free(field);
+}</code></pre></div>
+
             </div>
         </main>
 

@@ -167,7 +167,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="base-url" content="..">
-  <title>Herschel-Bulkley Worthington Jets & Droplets Produced by Bursting Bubbles | Herschel-Bulkley Worthington Jets & Droplets Produced by Bursting Bubbles</title>
+  <title>Herschel-Bulkley Worthington Jets &amp; Droplets Produced by Bursting Bubbles | Herschel-Bulkley Worthington Jets &amp; Droplets Produced by Bursting Bubbles</title>
   
   <!-- Critical CSS for fastest paint -->
   <style>
@@ -332,6 +332,7 @@
           }, 100); // Short delay to ensure DOM is ready
       });
   </script>
+  <meta name="comphy-docs-sanitiser" content="1">
 </head>
 <body id="top">
 <script>window.repoName = "BurstingBubble_Herschel-Bulkley";</script>
@@ -416,170 +417,117 @@
                                 
                                 
                 
-                <h1
-                id="herschel-bulkley-worthington-jets-droplets-produced-by-bursting-bubbles">Herschel-Bulkley
-                Worthington Jets &amp; Droplets Produced by Bursting
-                Bubbles</h1>
-                <p><a
-                href="https://comphy-lab.github.io/BurstingBubble_Herschel-Bulkley/"><img
-                src="https://img.shields.io/website?url=https%3A%2F%2Fcomphy-lab.github.io%2FBurstingBubble_Herschel-Bulkley%2F&amp;style=flat-square&amp;logo=github&amp;label=Website"
-                alt="Website Status" /></a> <a
-                href="https://publish.obsidian.md/comphy-lab/Herschel%E2%80%93Bulkley+formulation"><img
-                src="https://img.shields.io/badge/Documentation-Link-purple?style=flat&amp;logo=obsidian"
-                alt="Documentation" /></a> <a
-                href="https://youtu.be/NmvCVsiEZIA"><img
-                src="https://img.shields.io/badge/Demo-YouTube-red?style=flat&amp;logo=youtube"
-                alt="Demo" /></a> <a href="LICENSE"><img
-                src="https://img.shields.io/github/license/comphy-lab/BurstingBubble_Herschel-Bulkley?style=flat"
-                alt="License" /></a> <img
-                src="https://img.shields.io/github/repo-size/comphy-lab/BurstingBubble_Herschel-Bulkley"
-                alt="GitHub repo size" /> <img
-                src="https://img.shields.io/github/last-commit/comphy-lab/BurstingBubble_Herschel-Bulkley"
-                alt="GitHub last commit" /> <a
-                href="https://github.com/comphy-lab/BurstingBubble_Herschel-Bulkley/issues"><img
-                src="https://img.shields.io/github/issues/comphy-lab/BurstingBubble_Herschel-Bulkley"
-                alt="GitHub issues" /></a> <a
-                href="https://doi.org/10.5281/zenodo.14585953"><img
-                src="https://zenodo.org/badge/910477928.svg"
-                alt="DOI" /></a> <a
-                href="https://github.com/comphy-lab/BurstingBubble_Herschel-Bulkley"><img
-                src="https://img.shields.io/badge/GitHub-Repository-blue?style=flat-square&amp;logo=github"
-                alt="GitHub" /></a></p>
-                <p>This repository contains the simulation code and
-                analysis for studying the dynamics of Herschel-Bulkley
-                Worthington jets and droplets produced by bursting
-                bubbles. The code uses the Basilisk framework to
-                simulate bubble cavity collapse in non-Newtonian media,
-                examining how power-law index, yield stress, and
-                viscosity affect jet and droplet formation.</p>
-                <div class="repository-structure">
-                <ul>
-                <li><strong>basilisk/src/</strong> - Core Basilisk CFD
-                library (reference only, do not modify)</li>
-                <li><strong><a
-                href="simulationCases">simulationCases/</a></strong> -
-                Simulation cases and input/output data
-                <ul>
-                <li><strong><a
-                href="simulationCases/burstingBubbleHB.c.html">burstingBubbleHB.c</a></strong>
-                - Main Herschel-Bulkley bursting bubble simulation</li>
-                <li><strong><a
-                href="simulationCases/initial-condition-test.ipynb.html">initial-condition-test.ipynb</a></strong>
-                - Jupyter notebook for initial condition tests</li>
-                <li><strong><a
-                href="simulationCases/Makefile.html">Makefile</a></strong>
-                - Makefile for compiling/running cases</li>
-                <li><strong><a
-                href="simulationCases/runMake.sh.html">runMake.sh</a></strong>
-                - Helper script for running make</li>
-                </ul></li>
-                <li><strong><a href="src-local">src-local/</a></strong>
-                - Custom header files extending Basilisk functionality
-                <ul>
-                <li><strong><a
-                href="src-local/two-phaseVP-HB.h.html">two-phaseVP-HB.h</a></strong>
-                - Herschel-Bulkley two-phase flow model</li>
-                </ul></li>
-                <li><strong><a
-                href="postProcess">postProcess/</a></strong> -
-                Project-specific post-processing tools
-                <ul>
-                <li><strong><a
-                href="postProcess/getData.c.html">getData.c</a></strong>
-                - Data extraction utility</li>
-                <li><strong><a
-                href="postProcess/getFacets.c.html">getFacets.c</a></strong>
-                - Facet extraction utility</li>
-                <li><strong><a
-                href="postProcess/video.py.html">video.py</a></strong> -
-                Python script for video/visualization</li>
-                </ul></li>
-                <li><strong><a
-                href="reset_install_requirements.sh.html">reset_install_requirements.sh</a></strong>
-                - Script to set up Basilisk and dependencies</li>
-                </ul>
-                </div>
-                <h2 id="overview">Overview</h2>
-                <p>The project investigates how non-Newtonian behavior
-                influences bubble bursting dynamics by exploring the
-                phase space of effective Ohnesorge number, power-law
-                index, and plasto-capillary number using volume of
-                fluid-based finite volume simulations. The results
-                demonstrate how shear-thinning/thickening behavior and
-                yield stress significantly influence the overall
-                dynamics through the interplay of viscous and plastic
-                effects.</p>
-                <h2 id="installation-and-setup">Installation and
-                Setup</h2>
-                <p>To ensure you have the necessary tools and a fresh
-                Basilisk installation, use the provided script:</p>
-                <div class="code-block-container"><div class="code-block-container"><pre
-                class="sourceCode bash"><code class="sourceCode bash"><span id="cb1-1"><span class="ex">./reset_install_requirements.sh</span></span></code></pre></div></div>
-                <h3 id="function">Function</h3>
-                <p>This script checks for Basilisk installation and
-                compiles it if not present.</p>
-                <h3 id="os-compatibility">OS Compatibility</h3>
-                <p>Designed for macOS. If you encounter issues on Linux,
-                please open a GitHub issue.</p>
-                <h3 id="dependencies">Dependencies</h3>
-                <ul>
-                <li>Basilisk C is fetched and built automatically.</li>
-                <li>Xcode Command Line Tools (macOS) or equivalent
-                compiler toolchain (Linux) are required.</li>
-                </ul>
-                <h3 id="environment-setup">Environment Setup</h3>
-                <p>After running the script, a
-                <code>.project_config</code> file is created, setting
-                <code>BASILISK</code> and <code>PATH</code>
-                automatically.</p>
-                <p>If you have previously installed Basilisk or changed
-                dependencies, re-run the script with
-                <code>--hard</code>:</p>
-                <div class="code-block-container"><div class="code-block-container"><pre
-                class="sourceCode bash"><code class="sourceCode bash"><span id="cb2-1"><span class="ex">./reset_install_requirements.sh</span> <span class="at">--hard</span></span></code></pre></div></div>
-                <h2 id="running-the-code">Running the Code</h2>
-                <h3 id="recommended-method-using-makefile">Recommended
-                Method: Using Makefile</h3>
-                <p>The easiest way to compile and run the code is using
-                the Makefile approach:</p>
-                <ol type="1">
-                <li>Navigate to the <code>testCases</code>
-                directory:</li>
-                </ol>
-                <div class="code-block-container"><div class="code-block-container"><pre
-                class="sourceCode bash"><code class="sourceCode bash"><span id="cb3-1"><span class="bu">cd</span> testCases</span></code></pre></div></div>
-                <ol start="2" type="1">
-                <li>Compile and run using make (this runs the code
-                interactively using the browser):</li>
-                </ol>
-                <div class="code-block-container"><div class="code-block-container"><pre
-                class="sourceCode bash"><code class="sourceCode bash"><span id="cb4-1"><span class="va">CFLAGS</span><span class="op">=</span>-DDISPLAY=-1 <span class="fu">make</span> burstingBubbleVE.tst</span></code></pre></div></div>
-                <p>To run the code non-interactively, use the following
-                command:</p>
-                <div class="code-block-container"><div class="code-block-container"><pre
-                class="sourceCode bash"><code class="sourceCode bash"><span id="cb5-1"><span class="fu">make</span> burstingBubbleVE.tst</span></code></pre></div></div>
-                <h3
-                id="alternative-method-direct-compilation">Alternative
-                Method: Direct Compilation</h3>
-                <p>You can compile the code directly using
-                <code>qcc</code> in two ways:</p>
-                <ol type="1">
-                <li>Using include paths (recommended):</li>
-                </ol>
-                <div class="code-block-container"><div class="code-block-container"><pre
-                class="sourceCode bash"><code class="sourceCode bash"><span id="cb6-1"><span class="ex">qcc</span> <span class="at">-O2</span> <span class="at">-Wall</span> <span class="at">-disable-dimensions</span> <span class="at">-I</span><span class="va">$(</span><span class="ex">PWD</span><span class="va">)</span>/src-local <span class="at">-I</span><span class="va">$(</span><span class="ex">PWD</span><span class="va">)</span>/../src-local burstingBubbleVE.c <span class="at">-o</span> burstingBubbleVE <span class="at">-lm</span></span></code></pre></div></div>
-                <ol start="2" type="1">
-                <li>Without include paths:</li>
-                </ol>
-                <div class="code-block-container"><div class="code-block-container"><pre
-                class="sourceCode bash"><code class="sourceCode bash"><span id="cb7-1"><span class="ex">qcc</span> <span class="at">-O2</span> <span class="at">-Wall</span> <span class="at">-disable-dimensions</span> burstingBubbleVE.c <span class="at">-o</span> burstingBubbleVE <span class="at">-lm</span></span></code></pre></div></div>
-                <p><strong>Note</strong>: If using method 2, you must
-                first manually copy the <code>src-local</code> folder to
-                your running directory.</p>
-                <h3 id="local-execution">Local Execution</h3>
-                <p>MacOS:</p>
-                <div class="code-block-container"><div class="code-block-container"><pre
-                class="sourceCode bash"><code class="sourceCode bash"><span id="cb8-1"><span class="co"># First source the configuration</span></span>
+                <h1 id="herschel-bulkley-worthington-jets-droplets-produced-by-bursting-bubbles">Herschel-Bulkley
+Worthington Jets &amp; Droplets Produced by Bursting Bubbles</h1>
+<p><a href="https://comphy-lab.github.io/BurstingBubble_Herschel-Bulkley/" rel="noopener noreferrer"><img src="https://img.shields.io/website?url=https%3A%2F%2Fcomphy-lab.github.io%2FBurstingBubble_Herschel-Bulkley%2F&amp;style=flat-square&amp;logo=github&amp;label=Website" alt="Website Status"></a> <a href="https://publish.obsidian.md/comphy-lab/Herschel%E2%80%93Bulkley+formulation" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Documentation-Link-purple?style=flat&amp;logo=obsidian" alt="Documentation"></a> <a href="https://youtu.be/NmvCVsiEZIA" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Demo-YouTube-red?style=flat&amp;logo=youtube" alt="Demo"></a> <a href="LICENSE" rel="noopener noreferrer"><img src="https://img.shields.io/github/license/comphy-lab/BurstingBubble_Herschel-Bulkley?style=flat" alt="License"></a> <img src="https://img.shields.io/github/repo-size/comphy-lab/BurstingBubble_Herschel-Bulkley" alt="GitHub repo size"> <img src="https://img.shields.io/github/last-commit/comphy-lab/BurstingBubble_Herschel-Bulkley" alt="GitHub last commit"> <a href="https://github.com/comphy-lab/BurstingBubble_Herschel-Bulkley/issues" rel="noopener noreferrer"><img src="https://img.shields.io/github/issues/comphy-lab/BurstingBubble_Herschel-Bulkley" alt="GitHub issues"></a> <a href="https://doi.org/10.5281/zenodo.14585953" rel="noopener noreferrer"><img src="https://zenodo.org/badge/910477928.svg" alt="DOI"></a> <a href="https://github.com/comphy-lab/BurstingBubble_Herschel-Bulkley" rel="noopener noreferrer"><img src="https://img.shields.io/badge/GitHub-Repository-blue?style=flat-square&amp;logo=github" alt="GitHub"></a></p>
+<p>This repository contains the simulation code and analysis for
+studying the dynamics of Herschel-Bulkley Worthington jets and droplets
+produced by bursting bubbles. The code uses the Basilisk framework to
+simulate bubble cavity collapse in non-Newtonian media, examining how
+power-law index, yield stress, and viscosity affect jet and droplet
+formation.</p>
+<div class="repository-structure">
+<ul>
+<li><strong>basilisk/src/</strong> - Core Basilisk CFD library
+(reference only, do not modify)</li>
+<li><strong><a href="simulationCases" rel="noopener noreferrer">simulationCases/</a></strong> -
+Simulation cases and input/output data
+<ul>
+<li><strong><a href="simulationCases/burstingBubbleHB.c.html" rel="noopener noreferrer">burstingBubbleHB.c</a></strong>
+- Main Herschel-Bulkley bursting bubble simulation</li>
+<li><strong><a href="simulationCases/initial-condition-test.ipynb.html" rel="noopener noreferrer">initial-condition-test.ipynb</a></strong>
+- Jupyter notebook for initial condition tests</li>
+<li><strong><a href="simulationCases/Makefile.html" rel="noopener noreferrer">Makefile</a></strong> - Makefile
+for compiling/running cases</li>
+<li><strong><a href="simulationCases/runMake.sh.html" rel="noopener noreferrer">runMake.sh</a></strong> - Helper
+script for running make</li>
+</ul></li>
+<li><strong><a href="src-local" rel="noopener noreferrer">src-local/</a></strong> - Custom header
+files extending Basilisk functionality
+<ul>
+<li><strong><a href="src-local/two-phaseVP-HB.h.html" rel="noopener noreferrer">two-phaseVP-HB.h</a></strong> -
+Herschel-Bulkley two-phase flow model</li>
+</ul></li>
+<li><strong><a href="postProcess" rel="noopener noreferrer">postProcess/</a></strong> -
+Project-specific post-processing tools
+<ul>
+<li><strong><a href="postProcess/getData.c.html" rel="noopener noreferrer">getData.c</a></strong>
+- Data extraction utility</li>
+<li><strong><a href="postProcess/getFacets.c.html" rel="noopener noreferrer">getFacets.c</a></strong> - Facet
+extraction utility</li>
+<li><strong><a href="postProcess/video.py.html" rel="noopener noreferrer">video.py</a></strong> -
+Python script for video/visualization</li>
+</ul></li>
+<li><strong><a href="reset_install_requirements.sh.html" rel="noopener noreferrer">reset_install_requirements.sh</a></strong>
+- Script to set up Basilisk and dependencies</li>
+</ul>
+</div>
+<h2 id="overview">Overview</h2>
+<p>The project investigates how non-Newtonian behavior influences bubble
+bursting dynamics by exploring the phase space of effective Ohnesorge
+number, power-law index, and plasto-capillary number using volume of
+fluid-based finite volume simulations. The results demonstrate how
+shear-thinning/thickening behavior and yield stress significantly
+influence the overall dynamics through the interplay of viscous and
+plastic effects.</p>
+<h2 id="installation-and-setup">Installation and Setup</h2>
+<p>To build the Basilisk source committed in <code>basilisk/</code>, use
+the provided script:</p>
+<div class="code-block-container"><div class="code-block-container"><pre class="sourceCode bash"><code class="sourceCode bash"><span id="cb1-1"><span class="ex">./reset_install_requirements.sh</span></span></code></pre></div></div>
+<h3 id="function">Function</h3>
+<p>This script compiles the committed Basilisk source. It downloads
+nothing.</p>
+<h3 id="os-compatibility">OS Compatibility</h3>
+<p>Designed for macOS. If you encounter issues on Linux, please open a
+GitHub issue.</p>
+<h3 id="dependencies">Dependencies</h3>
+<ul>
+<li>Basilisk C is committed in <code>basilisk/</code> and built by the
+script.</li>
+<li>Xcode Command Line Tools (macOS) or equivalent compiler toolchain
+(Linux) are required.</li>
+</ul>
+<h3 id="environment-setup">Environment Setup</h3>
+<p>After running the script, a <code>.project_config</code> file is
+created, setting <code>BASILISK</code> and <code>PATH</code>
+automatically.</p>
+<p>To rebuild Basilisk from scratch, for example after changing
+compilers, re-run the script with <code>--hard</code>. The source itself
+is not replaced:</p>
+<div class="code-block-container"><div class="code-block-container"><pre class="sourceCode bash"><code class="sourceCode bash"><span id="cb2-1"><span class="ex">./reset_install_requirements.sh</span> <span class="at">--hard</span></span></code></pre></div></div>
+<h2 id="running-the-code">Running the Code</h2>
+<h3 id="recommended-method-using-makefile">Recommended Method: Using
+Makefile</h3>
+<p>The easiest way to compile and run the code is using the Makefile
+approach:</p>
+<ol type="1">
+<li>Navigate to the <code>testCases</code> directory:</li>
+</ol>
+<div class="code-block-container"><div class="code-block-container"><pre class="sourceCode bash"><code class="sourceCode bash"><span id="cb3-1"><span class="bu">cd</span> testCases</span></code></pre></div></div>
+<ol start="2" type="1">
+<li>Compile and run using make (this runs the code interactively using
+the browser):</li>
+</ol>
+<div class="code-block-container"><div class="code-block-container"><pre class="sourceCode bash"><code class="sourceCode bash"><span id="cb4-1"><span class="va">CFLAGS</span><span class="op">=</span>-DDISPLAY=-1 <span class="fu">make</span> burstingBubbleVE.tst</span></code></pre></div></div>
+<p>To run the code non-interactively, use the following command:</p>
+<div class="code-block-container"><div class="code-block-container"><pre class="sourceCode bash"><code class="sourceCode bash"><span id="cb5-1"><span class="fu">make</span> burstingBubbleVE.tst</span></code></pre></div></div>
+<h3 id="alternative-method-direct-compilation">Alternative Method:
+Direct Compilation</h3>
+<p>You can compile the code directly using <code>qcc</code> in two
+ways:</p>
+<ol type="1">
+<li>Using include paths (recommended):</li>
+</ol>
+<div class="code-block-container"><div class="code-block-container"><pre class="sourceCode bash"><code class="sourceCode bash"><span id="cb6-1"><span class="ex">qcc</span> <span class="at">-O2</span> <span class="at">-Wall</span> <span class="at">-disable-dimensions</span> <span class="at">-I</span><span class="va">$(</span><span class="ex">PWD</span><span class="va">)</span>/src-local <span class="at">-I</span><span class="va">$(</span><span class="ex">PWD</span><span class="va">)</span>/../src-local burstingBubbleVE.c <span class="at">-o</span> burstingBubbleVE <span class="at">-lm</span></span></code></pre></div></div>
+<ol start="2" type="1">
+<li>Without include paths:</li>
+</ol>
+<div class="code-block-container"><div class="code-block-container"><pre class="sourceCode bash"><code class="sourceCode bash"><span id="cb7-1"><span class="ex">qcc</span> <span class="at">-O2</span> <span class="at">-Wall</span> <span class="at">-disable-dimensions</span> burstingBubbleVE.c <span class="at">-o</span> burstingBubbleVE <span class="at">-lm</span></span></code></pre></div></div>
+<p><strong>Note</strong>: If using method 2, you must first manually
+copy the <code>src-local</code> folder to your running directory.</p>
+<h3 id="local-execution">Local Execution</h3>
+<p>MacOS:</p>
+<div class="code-block-container"><div class="code-block-container"><pre class="sourceCode bash"><code class="sourceCode bash"><span id="cb8-1"><span class="co"># First source the configuration</span></span>
 <span id="cb8-2"><span class="bu">source</span> .project_config</span>
 <span id="cb8-3"></span>
 <span id="cb8-4"><span class="co"># Compile using include paths (recommended)</span></span>
@@ -590,9 +538,8 @@
 <span id="cb8-9"></span>
 <span id="cb8-10"><span class="co"># Run the executable, only supports serial execution</span></span>
 <span id="cb8-11"><span class="ex">./burstingBubbleVE</span></span></code></pre></div></div>
-                <p>Linux:</p>
-                <div class="code-block-container"><div class="code-block-container"><pre
-                class="sourceCode bash"><code class="sourceCode bash"><span id="cb9-1"><span class="co"># First source the configuration</span></span>
+<p>Linux:</p>
+<div class="code-block-container"><div class="code-block-container"><pre class="sourceCode bash"><code class="sourceCode bash"><span id="cb9-1"><span class="co"># First source the configuration</span></span>
 <span id="cb9-2"><span class="bu">source</span> .project_config</span>
 <span id="cb9-3"></span>
 <span id="cb9-4"><span class="co"># Compile using include paths (recommended)</span></span>
@@ -606,28 +553,24 @@
 <span id="cb9-12"></span>
 <span id="cb9-13"><span class="co"># Run the executable</span></span>
 <span id="cb9-14"><span class="ex">./burstingBubbleVE</span></span></code></pre></div></div>
-                <h3 id="hpc-cluster-execution-e.g.-snellius">HPC Cluster
-                Execution (e.g., Snellius)</h3>
-                <p>For cluster environments, it is strongly recommended
-                to manually copy the <code>src-local</code> folder to
-                your working directory to ensure reliable compilation
-                across different cluster configurations:</p>
-                <ol type="1">
-                <li>First, copy the required files:</li>
-                </ol>
-                <div class="code-block-container"><div class="code-block-container"><pre
-                class="sourceCode bash"><code class="sourceCode bash"><span id="cb10-1"><span class="fu">cp</span> <span class="at">-r</span> /path/to/original/src-local .</span></code></pre></div></div>
-                <ol start="2" type="1">
-                <li>Compile the code for MPI:</li>
-                </ol>
-                <div class="code-block-container"><div class="code-block-container"><pre
-                class="sourceCode bash"><code class="sourceCode bash"><span id="cb11-1"><span class="va">CC99</span><span class="op">=</span><span class="st">&#39;mpicc -std=c99&#39;</span> <span class="ex">qcc</span> <span class="at">-Wall</span> <span class="at">-O2</span> <span class="at">-D_MPI</span><span class="op">=</span>1 <span class="at">-disable-dimensions</span> burstingBubbleVE.c <span class="at">-o</span> burstingBubbleVE <span class="at">-lm</span></span></code></pre></div></div>
-                <ol start="3" type="1">
-                <li>Create a SLURM job script (e.g.,
-                <code>run_simulation.sh</code>):</li>
-                </ol>
-                <div class="code-block-container"><div class="code-block-container"><pre
-                class="sourceCode bash"><code class="sourceCode bash"><span id="cb12-1"><span class="co">#!/bin/bash</span></span>
+<h3 id="hpc-cluster-execution-e.g.-snellius">HPC Cluster Execution
+(e.g., Snellius)</h3>
+<p>For cluster environments, it is strongly recommended to manually copy
+the <code>src-local</code> folder to your working directory to ensure
+reliable compilation across different cluster configurations:</p>
+<ol type="1">
+<li>First, copy the required files:</li>
+</ol>
+<div class="code-block-container"><div class="code-block-container"><pre class="sourceCode bash"><code class="sourceCode bash"><span id="cb10-1"><span class="fu">cp</span> <span class="at">-r</span> /path/to/original/src-local .</span></code></pre></div></div>
+<ol start="2" type="1">
+<li>Compile the code for MPI:</li>
+</ol>
+<div class="code-block-container"><div class="code-block-container"><pre class="sourceCode bash"><code class="sourceCode bash"><span id="cb11-1"><span class="va">CC99</span><span class="op">=</span><span class="st">'mpicc -std=c99'</span> <span class="ex">qcc</span> <span class="at">-Wall</span> <span class="at">-O2</span> <span class="at">-D_MPI</span><span class="op">=</span>1 <span class="at">-disable-dimensions</span> burstingBubbleVE.c <span class="at">-o</span> burstingBubbleVE <span class="at">-lm</span></span></code></pre></div></div>
+<ol start="3" type="1">
+<li>Create a SLURM job script (e.g.,
+<code>run_simulation.sh</code>):</li>
+</ol>
+<div class="code-block-container"><div class="code-block-container"><pre class="sourceCode bash"><code class="sourceCode bash"><span id="cb12-1"><span class="co">#!/bin/bash</span></span>
 <span id="cb12-2"></span>
 <span id="cb12-3"><span class="co">#SBATCH --nodes=1</span></span>
 <span id="cb12-4"><span class="co">#SBATCH --ntasks=32</span></span>
@@ -637,102 +580,79 @@
 <span id="cb12-8"><span class="co">#SBATCH --mail-user=v.sanjay@utwente.nl</span></span>
 <span id="cb12-9"></span>
 <span id="cb12-10"><span class="ex">srun</span> <span class="at">--mpi</span><span class="op">=</span>pmi2 <span class="at">-n</span> 32 <span class="at">--gres</span><span class="op">=</span>cpu:32 <span class="at">--mem-per-cpu</span><span class="op">=</span>1750mb burstingBubbleVE</span></code></pre></div></div>
-                <ol start="4" type="1">
-                <li>Submit the job:</li>
-                </ol>
-                <div class="code-block-container"><div class="code-block-container"><pre
-                class="sourceCode bash"><code class="sourceCode bash"><span id="cb13-1"><span class="ex">sbatch</span> run_simulation.sh</span></code></pre></div></div>
-                <h3 id="additional-running-scripts">Additional Running
-                Scripts</h3>
-                <p>The <code>z_extras/running</code> directory contains
-                supplementary materials and post-processing tools used
-                in the analysis. This includes C-based data extraction
-                utilities, Python visualization scripts, and analysis
-                notebooks. These tools were used to process simulation
-                outputs and generate figures for the study. For detailed
-                documentation of these tools, see the <a
-                href="z_extras/README.md.html">README</a> in the
-                <code>z_extras</code> directory.</p>
-                <h2 id="contributing">Contributing</h2>
-                <p><strong>Issues &amp; Contributions</strong>: Please
-                file bug reports, feature requests, or pull requests on
-                <a
-                href="https://github.com/comphy-lab/BurstingBubble_Herschel-Bulkley/issues">GitHub</a>.
-                When creating an issue, please:</p>
-                <ul>
-                <li>For bug reports: Include the error message, OS
-                version, and steps to reproduce the issue</li>
-                <li>For feature requests: Clearly describe the proposed
-                feature and its use case</li>
-                <li>For questions: Check existing issues and
-                documentation first</li>
-                </ul>
-                <p>We welcome contributions! Please feel free to submit
-                a Pull Request.</p>
-                <h2 id="reset-install-requirements-script">Reset Install
-                Requirements Script</h2>
-                <p>The <code>reset_install_requirements.sh</code> script
-                is designed to reset the installation requirements for
-                the project. This can be useful when you want to ensure
-                that all dependencies are fresh and up-to-date.</p>
-                <h3 id="purpose">Purpose</h3>
-                <p>The script re-installs all required packages as
-                specified in the requirements file, ensuring that the
-                project’s dependencies are up-to-date and
-                consistent.</p>
-                <h3 id="usage">Usage</h3>
-                <p>To run the script, use the following command in your
-                terminal:</p>
-                <div class="code-block-container"><div class="code-block-container"><pre
-                class="sourceCode bash"><code class="sourceCode bash"><span id="cb14-1"><span class="fu">bash</span> reset_install_requirements.sh</span></code></pre></div></div>
-                <p>Make sure to have the necessary permissions to
-                execute the script.</p>
-                <h2 id="citation">Citation</h2>
-                <p>If you use this code in your research, please
-                cite:</p>
-                <h3 id="software">Software</h3>
-                <!-- Add software citation when available -->
-                <h2 id="authors">Authors</h2>
-                <ul>
-                <li>Vatsal Sanjay (University of Twente), <a
-                href="mailto:vatsalsanjay@gmail.com">vatsalsanjay@gmail.com</a></li>
-                </ul>
-                <h2 id="license">License</h2>
-                <p>This project is licensed under standard academic
-                terms. Please cite the paper and software if you use
-                this code in your research.</p>
-                <h2 id="generated-documentation">Generated
-                Documentation</h2>
-                <h3 id="root-directory">Root Directory</h3>
-                <ul>
-                <li><a
-                href="reset_install_requirements.sh.html">reset_install_requirements.sh</a></li>
-                </ul>
-                <h3 id="postprocess">postProcess</h3>
-                <ul>
-                <li><a
-                href="postProcess/getData.c.html">postProcess/getData.c</a></li>
-                <li><a
-                href="postProcess/getFacets.c.html">postProcess/getFacets.c</a></li>
-                <li><a
-                href="postProcess/video.py.html">postProcess/video.py</a></li>
-                </ul>
-                <h3 id="simulationcases">simulationCases</h3>
-                <ul>
-                <li><a
-                href="simulationCases/Makefile.html">simulationCases/Makefile</a></li>
-                <li><a
-                href="simulationCases/burstingBubbleHB.c.html">simulationCases/burstingBubbleHB.c</a></li>
-                <li><a
-                href="simulationCases/initial-condition-test.ipynb.html">simulationCases/initial-condition-test.ipynb</a></li>
-                <li><a
-                href="simulationCases/runMake.sh.html">simulationCases/runMake.sh</a></li>
-                </ul>
-                <h3 id="src-local">src-local</h3>
-                <ul>
-                <li><a
-                href="src-local/two-phaseVP-HB.h.html">src-local/two-phaseVP-HB.h</a></li>
-                </ul>
+<ol start="4" type="1">
+<li>Submit the job:</li>
+</ol>
+<div class="code-block-container"><div class="code-block-container"><pre class="sourceCode bash"><code class="sourceCode bash"><span id="cb13-1"><span class="ex">sbatch</span> run_simulation.sh</span></code></pre></div></div>
+<h3 id="additional-running-scripts">Additional Running Scripts</h3>
+<p>The <code>z_extras/running</code> directory contains supplementary
+materials and post-processing tools used in the analysis. This includes
+C-based data extraction utilities, Python visualization scripts, and
+analysis notebooks. These tools were used to process simulation outputs
+and generate figures for the study. For detailed documentation of these
+tools, see the <a href="z_extras/README.md.html" rel="noopener noreferrer">README</a> in the
+<code>z_extras</code> directory.</p>
+<h2 id="contributing">Contributing</h2>
+<p><strong>Issues &amp; Contributions</strong>: Please file bug reports,
+feature requests, or pull requests on <a href="https://github.com/comphy-lab/BurstingBubble_Herschel-Bulkley/issues" rel="noopener noreferrer">GitHub</a>.
+When creating an issue, please:</p>
+<ul>
+<li>For bug reports: Include the error message, OS version, and steps to
+reproduce the issue</li>
+<li>For feature requests: Clearly describe the proposed feature and its
+use case</li>
+<li>For questions: Check existing issues and documentation first</li>
+</ul>
+<p>We welcome contributions! Please feel free to submit a Pull
+Request.</p>
+<h2 id="reset-install-requirements-script">Reset Install Requirements
+Script</h2>
+<p>The <code>reset_install_requirements.sh</code> script builds the
+Basilisk source committed in <code>basilisk/</code> and writes
+<code>.project_config</code>.</p>
+<h3 id="purpose">Purpose</h3>
+<p>The script compiles the committed Basilisk tree for the current
+platform and checks that <code>qcc</code> runs. It downloads nothing, so
+local fixes in the committed tree are kept.</p>
+<h3 id="usage">Usage</h3>
+<p>To run the script, use the following command in your terminal:</p>
+<div class="code-block-container"><div class="code-block-container"><pre class="sourceCode bash"><code class="sourceCode bash"><span id="cb14-1"><span class="fu">bash</span> reset_install_requirements.sh</span></code></pre></div></div>
+<p>Make sure to have the necessary permissions to execute the
+script.</p>
+<h2 id="citation">Citation</h2>
+<p>If you use this code in your research, please cite:</p>
+<h3 id="software">Software</h3>
+
+<h2 id="authors">Authors</h2>
+<ul>
+<li>Vatsal Sanjay (University of Twente), <a href="mailto:vatsalsanjay@gmail.com" rel="noopener noreferrer">vatsalsanjay@gmail.com</a></li>
+</ul>
+<h2 id="license">License</h2>
+<p>This project is licensed under standard academic terms. Please cite
+the paper and software if you use this code in your research.</p>
+<h2 id="generated-documentation">Generated Documentation</h2>
+<h3 id="root-directory">Root Directory</h3>
+<ul>
+<li><a href="reset_install_requirements.sh.html" rel="noopener noreferrer">reset_install_requirements.sh</a></li>
+</ul>
+<h3 id="postprocess">postProcess</h3>
+<ul>
+<li><a href="postProcess/getData.c.html" rel="noopener noreferrer">postProcess/getData.c</a></li>
+<li><a href="postProcess/getFacets.c.html" rel="noopener noreferrer">postProcess/getFacets.c</a></li>
+<li><a href="postProcess/video.py.html" rel="noopener noreferrer">postProcess/video.py</a></li>
+</ul>
+<h3 id="simulationcases">simulationCases</h3>
+<ul>
+<li><a href="simulationCases/Makefile.html" rel="noopener noreferrer">simulationCases/Makefile</a></li>
+<li><a href="simulationCases/burstingBubbleHB.c.html" rel="noopener noreferrer">simulationCases/burstingBubbleHB.c</a></li>
+<li><a href="simulationCases/initial-condition-test.ipynb.html" rel="noopener noreferrer">simulationCases/initial-condition-test.ipynb</a></li>
+<li><a href="simulationCases/runMake.sh.html" rel="noopener noreferrer">simulationCases/runMake.sh</a></li>
+</ul>
+<h3 id="src-local">src-local</h3>
+<ul>
+<li><a href="src-local/two-phaseVP-HB.h.html" rel="noopener noreferrer">src-local/two-phaseVP-HB.h</a></li>
+</ul>
+
             </div>
         </main>
 

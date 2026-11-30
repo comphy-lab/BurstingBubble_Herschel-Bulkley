@@ -167,7 +167,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="base-url" content="..">
-  <title>simulationCases/runMake.sh | Herschel-Bulkley Worthington Jets & Droplets Produced by Bursting Bubbles</title>
+  <title>simulationCases/runMake.sh | Herschel-Bulkley Worthington Jets &amp; Droplets Produced by Bursting Bubbles</title>
   
   <!-- Critical CSS for fastest paint -->
   <style>
@@ -332,6 +332,7 @@
           }, 100); // Short delay to ensure DOM is ready
       });
   </script>
+  <meta name="comphy-docs-sanitiser" content="1">
 </head>
 <body id="top">
 <script>window.repoName = "BurstingBubble_Herschel-Bulkley";</script>
@@ -423,8 +424,7 @@
                 </div>
                 
                 <h1 id="runmake.sh">runMake.sh</h1>
-                <div class="code-block-container"><div class="code-block-container"><pre
-                class="sourceCode bash"><code class="sourceCode bash"><span id="cb1-1"><span class="co">#!/bin/bash</span></span>
+<div class="code-block-container"><div class="code-block-container"><pre class="sourceCode bash"><code class="sourceCode bash"><span id="cb1-1"><span class="co">#!/bin/bash</span></span>
 <span id="cb1-2"></span>
 <span id="cb1-3"><span class="bu">source</span> ../.project_config</span>
 <span id="cb1-4"><span class="bu">echo</span> <span class="dt">\$</span>BASILISK</span>
@@ -434,6 +434,7 @@
 <span id="cb1-8"><span class="ex">qcc</span> <span class="at">-O2</span> <span class="at">-Wall</span> <span class="at">-disable-dimensions</span> <span class="at">-I\$</span><span class="er">(</span><span class="ex">PWD</span><span class="kw">)</span><span class="ex">/src-local</span> <span class="at">-I\$</span><span class="er">(</span><span class="ex">PWD</span><span class="kw">)</span><span class="ex">/../src-local</span> <span class="dt">\$</span>1.c <span class="at">-o</span> <span class="dt">\$</span>1/\$1 <span class="at">-lm</span> </span>
 <span id="cb1-9"><span class="bu">cd</span> <span class="dt">\$</span>1</span>
 <span id="cb1-10"><span class="ex">./\$1</span></span></code></pre></div></div>
+
             </div>
         </main>
 
